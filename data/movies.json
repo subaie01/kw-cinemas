@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:45:22.010140+00:00",
+  "last_updated": "2026-11-29T12:59:21.909780+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -55,7 +55,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Focker%20In%20Law%20official%20trailer",
       "ratings": {
-        "imdb": "6.1"
+        "imdb": "6.2"
       },
       "imdb_id": "tt34966140",
       "release_date": "2026-11-25",
@@ -101,7 +101,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed---Arabic/HO00004597"
         },
         {
           "id": "sky",
@@ -191,7 +191,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20official%20trailer",
       "ratings": {
-        "imdb": "8.9"
+        "imdb": "8.8"
       },
       "imdb_id": "tt45368240",
       "release_date": "2026-09-06",
@@ -392,6 +392,64 @@
       ]
     },
     {
+      "id": "local-dune",
+      "title_ar": "دون",
+      "title_en": "Dune",
+      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
+      "genres_ar": [
+        "مغامرات",
+        "خيال علمي"
+      ],
+      "runtime_min": 154,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
+      "trailer_youtube_id": "a6MnpDGufz4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20official%20trailer",
+      "ratings": {
+        "imdb": "8.0"
+      },
+      "imdb_id": "tt1160419",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
+        }
+      ]
+    },
+    {
+      "id": "local-dunepart2",
+      "title_ar": "دوون الجزء الثاني",
+      "title_en": "Dune: Part Two",
+      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 162,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
+      "trailer_youtube_id": "TfeQknnCnVI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Two%20official%20trailer",
+      "ratings": {
+        "imdb": "8.4"
+      },
+      "imdb_id": "tt15239678",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
+        }
+      ]
+    },
+    {
       "id": "local-scorpion",
       "title_ar": "سكوربيان",
       "title_en": "Scorpion",
@@ -562,7 +620,9 @@
       "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004598_022.jpg",
       "trailer_youtube_id": "3fsg175808I",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Prempaatta%20-%20Malayalam%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "6.0"
+      },
       "imdb_id": "tt38492881",
       "release_date": null,
       "matched": true,

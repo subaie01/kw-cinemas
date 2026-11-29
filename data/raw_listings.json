@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-28T12:45:16.644697+00:00",
+  "scraped_at": "2026-11-29T12:59:14.086122+00:00",
   "failures": [
     "vox"
   ],
@@ -37,7 +37,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed---Arabic/HO00004597"
         },
         {
           "id": "sky",
@@ -51,8 +51,8 @@
         "رسوم متحركة",
         "مغامرات"
       ],
-      "runtime_min": 109,
-      "trailer_youtube_id": "UPG3R5778Gs"
+      "runtime_min": 110,
+      "trailer_youtube_id": "90AgRZrmCjQ"
     },
     "papertiger": {
       "title_en": "Paper Tiger",
@@ -202,6 +202,48 @@
       ],
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
+    },
+    "dune": {
+      "title_en": "Dune",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
+      "title_ar": "دون",
+      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
+      "genres_ar": [
+        "مغامرات",
+        "خيال علمي"
+      ],
+      "runtime_min": 154,
+      "trailer_youtube_id": "a6MnpDGufz4"
+    },
+    "dunepart2": {
+      "title_en": "Dune: Part Two",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
+      "title_ar": "دوون الجزء الثاني",
+      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 162,
+      "trailer_youtube_id": "TfeQknnCnVI"
     },
     "yehpremmolliya": {
       "title_en": "Yeh Prem Mol Liya - Hindi",
