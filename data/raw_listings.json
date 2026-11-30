@@ -1,9 +1,111 @@
 {
-  "scraped_at": "2026-11-29T12:59:14.086122+00:00",
+  "scraped_at": "2026-11-30T14:57:40.025100+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
+    "violentnight2": {
+      "title_en": "Violent Night 2",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001571.jpg"
+    },
+    "spidermanbrandnewbrandnewday": {
+      "title_en": "Spider Man: (Brand New) Brand New Day",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001570.jpg"
+    },
+    "maseratithebrothers": {
+      "title_en": "Maserati: The Brothers",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/maserati-the-brothers/9999001569/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001569.jpg"
+    },
+    "dune": {
+      "title_en": "Dune",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/dune/9999001567/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001567.jpg",
+      "title_ar": "دون",
+      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
+      "genres_ar": [
+        "مغامرات",
+        "خيال علمي"
+      ],
+      "runtime_min": 154,
+      "trailer_youtube_id": "a6MnpDGufz4"
+    },
+    "dunepart2": {
+      "title_en": "Dune: Part Two",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-two/9999001566/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001566.jpg",
+      "title_ar": "دوون الجزء الثاني",
+      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 162,
+      "trailer_youtube_id": "TfeQknnCnVI"
+    },
+    "monstermia": {
+      "title_en": "Monster Mia",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001565.jpg"
+    },
     "fockerinlaw": {
       "title_en": "Focker In Law",
       "languages": [
@@ -202,48 +304,6 @@
       ],
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
-    },
-    "dune": {
-      "title_en": "Dune",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
-      "title_ar": "دون",
-      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
-      "genres_ar": [
-        "مغامرات",
-        "خيال علمي"
-      ],
-      "runtime_min": 154,
-      "trailer_youtube_id": "a6MnpDGufz4"
-    },
-    "dunepart2": {
-      "title_en": "Dune: Part Two",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
-      "title_ar": "دوون الجزء الثاني",
-      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 162,
-      "trailer_youtube_id": "TfeQknnCnVI"
     },
     "yehpremmolliya": {
       "title_en": "Yeh Prem Mol Liya - Hindi",
