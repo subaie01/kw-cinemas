@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T14:57:40.025100+00:00",
+  "scraped_at": "2026-12-01T22:17:56.812140+00:00",
   "failures": [
     "vox"
   ],
@@ -11,11 +11,23 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Violent-Night-2/HO00004483"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001571.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001571.jpg",
+      "title_ar": "فويلنت نايت ٢",
+      "synopsis_ar": "إذا كنت لطيفًا، فستحصل على هدايا من الرجل الكبير. وإذا كنت شقيًا، فستنال العقاب. \r\nولكن عندما ينسى سانتا المعنى الحقيقي لعيد الميلاد، يجد نفسه في قلب مجتمع مركز تسوق نابض بالحياة في حاجة ماسة إلى مساعدته.",
+      "genres_ar": [
+        "أكشن",
+        "كوميدي"
+      ],
+      "runtime_min": 110,
+      "trailer_youtube_id": "2v1tlp9VedM"
     },
     "spidermanbrandnewbrandnewday": {
       "title_en": "Spider Man: (Brand New) Brand New Day",
@@ -24,11 +36,23 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Spider-Man:-(Brand-New)-Brand-New-Day/HO00004599"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001570.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001570.jpg",
+      "title_ar": "سبايدر مان : (براند نيو) براند نيو داي",
+      "synopsis_ar": "إنه يوم جديد لبيتر باركر. إن مكافحة الجريمة بدوام كامل كرجل العنكبوت في عالم لا يتذكره - وضغط رؤية أصدقائه القدامى يمضون قدمًا بدونه - يثير تغييرًا في بيتر قد لا يكون لديه القدرة على السيطرة عليه.",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات",
+        "خيالي"
+      ],
+      "runtime_min": 148
     },
     "maseratithebrothers": {
       "title_en": "Maserati: The Brothers",
@@ -37,11 +61,23 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/maserati-the-brothers/9999001569/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001569.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001569.jpg",
+      "title_ar": "ماسارتي : ذا بروذرز",
+      "synopsis_ar": "مازيراتي: الإخوة هي دراما سباقات من إخراج الفائز بجائزة الأوسكار روبرت موريسكو. يتتبع الفيلم ألفيري وبيندو وكارلو مازيراتي من ورشة عمل في بولونيا في عام 1914 إلى طموحهم في أن يصبحوا أول علامة تجارية إيطالية تفوز بسباق إنديانابوليس 500 - وهو إنجاز حققته",
+      "genres_ar": [
+        "رياضي",
+        "دراما"
+      ],
+      "runtime_min": 95,
+      "trailer_youtube_id": "_AN8SLU4jgo"
     },
     "dune": {
       "title_en": "Dune",
@@ -100,11 +136,24 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Monster-Mia/HO00004517"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001565.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001565.jpg",
+      "title_ar": "مونستر ميا",
+      "synopsis_ar": "تصل الطالبة المطرودة ميا وفأرها الأليف كوينتن إلى أكاديمية روتوود، حيث أنها الإنسان الوحيد بين زملاء الوحوش. مع كراهية المدير فان فلاد للبشر، يجب عليها التعاون مع الوحوش لإحباط مخططاته.",
+      "genres_ar": [
+        "رسوم متحركة",
+        "عائلي",
+        "خيالي"
+      ],
+      "runtime_min": 82,
+      "trailer_youtube_id": "vWRIDyj2dXQ"
     },
     "fockerinlaw": {
       "title_en": "Focker In Law",
@@ -511,26 +560,24 @@
       "runtime_min": 156,
       "trailer_youtube_id": "HctNT1OakSE"
     },
-    "prempaatta": {
-      "title_en": "Prempaatta - Malayalam",
+    "hailmary": {
+      "title_en": "Hail Mary - Malayalam",
       "languages": [
         "Malayalam"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Prempaatta---Malayalam/HO00004598"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004598_022.jpg",
-      "title_ar": "بريمباتا - مالايالم",
-      "synopsis_ar": "تجسّد القصة، التي تدور أحداثها على خلفية مخيم NSS، الطاقة والروح الجماعية والحنين إلى حياة الحرم الجامعي مع استكشاف موضوعات الصداقة والموسيقى والرومانسية بين الطلاب الشباب الذين يكتشفون أنفسهم.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
+      "title_ar": "هايل مايري",
+      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
       "genres_ar": [
-        "كوميدي",
-        "رومانسي"
+        "إثارة"
       ],
-      "runtime_min": 126,
-      "trailer_youtube_id": "3fsg175808I"
+      "runtime_min": 150
     }
   }
 }

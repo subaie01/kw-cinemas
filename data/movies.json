@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T14:57:51.206886+00:00",
+  "last_updated": "2026-12-01T22:18:05.854518+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -126,7 +126,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Hunger%20Games%3A%20Sunrise%20On%20The%20Reaping%20official%20trailer",
       "ratings": {
-        "imdb": "7.5"
+        "imdb": "7.4"
       },
       "imdb_id": "tt32558705",
       "release_date": "2026-10-28",
@@ -166,6 +166,10 @@
         "English"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/maserati-the-brothers/9999001569/NowShowing"
@@ -322,6 +326,10 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Monster-Mia/HO00004517"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
         }
@@ -375,6 +383,10 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Violent-Night-2/HO00004483"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571/NowShowing"
         }
@@ -398,6 +410,10 @@
         "English"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Spider-Man:-(Brand-New)-Brand-New-Day/HO00004599"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570/NowShowing"
@@ -717,31 +733,30 @@
       ]
     },
     {
-      "id": "wd-Q141949338",
-      "title_ar": "بريمباتا - مالايالم",
-      "title_en": "Prempaatta - Malayalam",
-      "synopsis_ar": "تجسّد القصة، التي تدور أحداثها على خلفية مخيم NSS، الطاقة والروح الجماعية والحنين إلى حياة الحرم الجامعي مع استكشاف موضوعات الصداقة والموسيقى والرومانسية بين الطلاب الشباب الذين يكتشفون أنفسهم.",
+      "id": "local-hailmary",
+      "title_ar": "هايل مايري",
+      "title_en": "Hail Mary - Malayalam",
+      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
       "genres_ar": [
-        "كوميدي",
-        "رومانسي"
+        "إثارة"
       ],
-      "runtime_min": 126,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004598_022.jpg",
-      "trailer_youtube_id": "3fsg175808I",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Prempaatta%20-%20Malayalam%20official%20trailer",
+      "runtime_min": 150,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Hail%20Mary%20-%20Malayalam%20official%20trailer",
       "ratings": {
-        "imdb": "8.6"
+        "imdb": "6.4"
       },
-      "imdb_id": "tt38492881",
+      "imdb_id": "tt0089366",
       "release_date": null,
-      "matched": true,
+      "matched": false,
       "languages": [
         "Malayalam"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Prempaatta---Malayalam/HO00004598"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
         }
       ]
     }
