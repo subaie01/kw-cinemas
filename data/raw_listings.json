@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-01T22:17:56.812140+00:00",
+  "scraped_at": "2026-12-03T03:29:20.165299+00:00",
   "failures": [
     "vox"
   ],
@@ -52,7 +52,8 @@
         "مغامرات",
         "خيالي"
       ],
-      "runtime_min": 148
+      "runtime_min": 148,
+      "trailer_youtube_id": "FL5RBUGHOAY"
     },
     "maseratithebrothers": {
       "title_en": "Maserati: The Brothers",
@@ -78,6 +79,30 @@
       ],
       "runtime_min": 95,
       "trailer_youtube_id": "_AN8SLU4jgo"
+    },
+    "grin": {
+      "title_en": "Grin",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Grin/HO00004608"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/grin/9999001568/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001568.jpg",
+      "title_ar": "قرين",
+      "synopsis_ar": "على أمل تحسين المزاج، تقرر عائلة فينش لعب لعبة لوحية غامضة تسمى غرين. ما يبدأ كمتعة غير مؤذية سرعان ما يتحول إلى رعب لا يمكن تصوره عندما توقظ اللعبة قوة شريرة مرتبطة بسر رهيب يشاركهم جميعًا.",
+      "genres_ar": [
+        "رعب"
+      ],
+      "runtime_min": 81,
+      "trailer_youtube_id": "kDXuGlwmuw0"
     },
     "dune": {
       "title_en": "Dune",
@@ -188,7 +213,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed---Arabic/HO00004597"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
         },
         {
           "id": "sky",
@@ -202,132 +227,8 @@
         "رسوم متحركة",
         "مغامرات"
       ],
-      "runtime_min": 110,
-      "trailer_youtube_id": "90AgRZrmCjQ"
-    },
-    "papertiger": {
-      "title_en": "Paper Tiger",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Paper-Tiger/HO00004538"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/paper-tiger/9999001562/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001562.jpg",
-      "title_ar": "بريمر تايقر",
-      "synopsis_ar": "يسعى شقيقان إلى الحلم الأمريكي ولكنهما يتورطان في مخطط مافيا روسي خطير يرهب عائلتهما، ويختبران روابطهما عندما تصبح الخيانة ممكنة.",
-      "genres_ar": [
-        "جريمة",
-        "إثارة"
-      ],
-      "runtime_min": 113,
-      "trailer_youtube_id": "8yaUn67lcXM"
-    },
-    "lelabazitkhalis": {
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/lela-bazit-khalis-(egyptian)-arabic/9999001561/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
-      "title_ar": "ليلة باظت خالص",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "trailer_youtube_id": "Fsm_PKU8Ut8"
-    },
-    "travellershellsaudi": {
-      "title_en": "Traveller’s Hell (Saudi) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/traveller’s-hell-(saudi)-arabic/9999001560/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
-      "title_ar": "جحيم العابرين",
-      "synopsis_ar": "تصادف فتاة في طريق جبلي معروف بحوادث الإختفاء والقتل، شاب تعطلت سيارته ويطلب منها أن توصله لأقرب محطة ، لتبدأ رحلة ليلية تزداد غرابةً وخطراً مع مرور الوقت.",
-      "genres_ar": [
-        "null",
-        "غموض"
-      ],
-      "runtime_min": 91,
-      "trailer_youtube_id": "IRBuXuZBdmo"
-    },
-    "hungergamessunriseonthereaping": {
-      "title_en": "The Hunger Games: Sunrise On The Reaping",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/the-hunger-games-sunrise-on-the-reaping/9999001558/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001558.jpg",
-      "title_ar": "ذا هنقر قايمس: سانرايز اون ذا رايبنق",
-      "synopsis_ar": "تعيد ألعاب الجوع: شروق الشمس على الحصاد زيارة عالم بانيم وتتبع الشاب هايمتش أبرناثي (جوزيف زادا) قبل أربعة وعشرين عامًا من أحداث ألعاب الجوع، بدءًا من صباح يوم جني ألعاب الجوع الخمسين، والمعروفة أيضًا باسم الربع الثاني.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 158,
-      "trailer_youtube_id": "yVyiizh6uNY"
-    },
-    "iplayrocky": {
-      "title_en": "I Play Rocky",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/i-play-rocky/9999001557/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001557.jpg",
-      "title_ar": "اي بلاي روكي",
-      "synopsis_ar": "قصة حقيقية لممثل مجهول يعتقد أنه لم يكن من المفترض أن يكتب روكي فحسب، بل أن يلعب دور روكي بالبوا. في مواجهة الرفض المستمر، يخاطر سيلفستر ستالون بكل شيء، ويرفض التخلي عن الدور القيادي ضد الصعاب المستحيلة.",
-      "genres_ar": [
-        "سيرة ذاتية",
-        "دراما"
-      ],
-      "runtime_min": 124,
-      "trailer_youtube_id": "M2LcIlzL7DA"
+      "runtime_min": 109,
+      "trailer_youtube_id": "UPG3R5778Gs"
     },
     "hadoota": {
       "title_en": "Hadoota (Egyptian) - Arabic",
@@ -354,68 +255,151 @@
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
     },
-    "yehpremmolliya": {
-      "title_en": "Yeh Prem Mol Liya - Hindi",
+    "hungergamessunriseonthereaping": {
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004482_918.jpg",
+      "title_ar": "ذا هنقر قايمس: سانرايز اون ذا رايبنق",
+      "synopsis_ar": "تعيد ألعاب الجوع: شروق الشمس على الحصاد زيارة عالم بانيم وتتبع الشاب هايمتش أبرناثي (جوزيف زادا) قبل أربعة وعشرين عامًا من أحداث ألعاب الجوع، بدءًا من صباح يوم جني ألعاب الجوع الخمسين، والمعروفة أيضًا باسم الربع الثاني.",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 158,
+      "trailer_youtube_id": "yVyiizh6uNY"
+    },
+    "maatrubhumi": {
+      "title_en": "Maatrubhumi - Hindi",
       "languages": [
         "Hindi"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Yeh-Prem-Mol-Liya---Hindi/HO00004593"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004593_841.jpg",
-      "title_ar": "ياه بريم مول ليه - هندي",
-      "synopsis_ar": "شاب من بلدة صغيرة يسعى لتحقيق أحلام كبيرة في مومباي يقلب التقاليد رأسًا على عقب عندما ينتقل إلى منزل زوجته برفقة عائلته بأكملها - مما يجبر عائلتين متصادمتين على معرفة ما هو الحب الحقيقي،\r\nوما هو الاحترام في الواقع.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
+      "title_ar": "مااترومن",
+      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
       "genres_ar": [
-        "عائلي",
+        "أكشن",
+        "دراما",
+        "حربي"
+      ],
+      "runtime_min": 152,
+      "trailer_youtube_id": "zRA-whTcz-c"
+    },
+    "eetha": {
+      "title_en": "Eetha - Hindi",
+      "languages": [
+        "Hindi"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Eetha---Hindi/HO00004614"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004614_328.jpg",
+      "title_ar": "ايثا -هندي",
+      "synopsis_ar": "تتبع فيتاباي نارايانغاونكار، فنانة تاماشا ولافاني الماراثية الشهيرة التي بدأت من بدايات متواضعة لتصبح واحدة من أشهر فنانات المسرح الشعبي في ماهاراشترا.",
+      "genres_ar": [
+        "دراما",
+        "موسيقى"
+      ],
+      "runtime_min": 169,
+      "trailer_youtube_id": "HSy3bjRFvaA"
+    },
+    "iplayrocky": {
+      "title_en": "I Play Rocky",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004527_629.jpg",
+      "title_ar": "اي بلاي روكي",
+      "synopsis_ar": "قصة حقيقية لممثل مجهول يعتقد أنه لم يكن من المفترض أن يكتب روكي فحسب، بل أن يلعب دور روكي بالبوا. في مواجهة الرفض المستمر، يخاطر سيلفستر ستالون بكل شيء، ويرفض التخلي عن الدور القيادي ضد الصعاب المستحيلة.",
+      "genres_ar": [
+        "سيرة ذاتية",
         "دراما"
       ],
-      "runtime_min": 172,
-      "trailer_youtube_id": "6nG8fLO6Kvg"
+      "runtime_min": 124,
+      "trailer_youtube_id": "M2LcIlzL7DA"
     },
-    "scorpion": {
-      "title_en": "Scorpion",
+    "travellershellsaudi": {
+      "title_en": "Traveller’s Hell (Saudi) - Arabic",
       "languages": [
-        "English"
+        "Arabic"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Scorpion/HO00004564"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004564_059.jpg",
-      "title_ar": "سكوربيان",
-      "synopsis_ar": "يختبئ قاتل وكالة المخابرات المركزية بعد سقوطه في مهمة فاشلة. لحماية ابنته، يجب عليه الإطاحة برئيس الوكالة الذي أوقع به.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004580_934.jpg",
+      "title_ar": "جحيم العابرين",
+      "synopsis_ar": "تصادف فتاة في طريق جبلي معروف بحوادث الإختفاء والقتل، شاب تعطلت سيارته ويطلب منها أن توصله لأقرب محطة ، لتبدأ رحلة ليلية تزداد غرابةً وخطراً مع مرور الوقت.",
       "genres_ar": [
-        "أكشن"
+        "null",
+        "غموض"
       ],
       "runtime_min": 91,
-      "trailer_youtube_id": "lbSWfhkULW8"
+      "trailer_youtube_id": "IRBuXuZBdmo"
     },
-    "forgottenisland": {
-      "title_en": "Forgotten Island",
+    "lelabazitkhalis": {
+      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
       "languages": [
-        "English"
+        "Arabic"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Forgotten-Island/HO00004344"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004344_612.jpg",
-      "title_ar": "فورقاتن ايلاند",
-      "synopsis_ar": "يصبح اثنان من أفضل الأصدقاء عالقين في عالم ناكالي الغامض، حيث قد يكلفهم هروبهم الوحيد ذكرياتهم المشتركة طوال حياتهم.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
+      "title_ar": "ليلة باظت خالص",
+      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
       "genres_ar": [
-        "رسوم متحركة",
-        "أكشن",
-        "مغامرات"
+        "كوميدي"
       ],
-      "runtime_min": 108,
-      "trailer_youtube_id": "vzh5GyOKJgA"
+      "runtime_min": 106,
+      "trailer_youtube_id": "Fsm_PKU8Ut8"
+    },
+    "crypto": {
+      "title_en": "Crypto (Egyptian) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004562_737.jpg",
+      "title_ar": "كريبتو",
+      "synopsis_ar": "قصة قائمة على الشخصيات تدور حول عالم عصابات حيث تتقاطع السلطة والولاء والعواقب في إطار يحمل ً طابعا ً كوميديا ساخراً",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 100,
+      "trailer_youtube_id": "CHbkM6Ybsn0"
     },
     "youcanseeeverything": {
       "title_en": "You Can See Everything",
@@ -438,45 +422,46 @@
       "runtime_min": 175,
       "trailer_youtube_id": "OYJLNiESBGY"
     },
-    "crypto": {
-      "title_en": "Crypto (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004562_737.jpg",
-      "title_ar": "كريبتو",
-      "synopsis_ar": "قصة قائمة على الشخصيات تدور حول عالم عصابات حيث تتقاطع السلطة والولاء والعواقب في إطار يحمل ً طابعا ً كوميديا ساخراً",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 100,
-      "trailer_youtube_id": "CHbkM6Ybsn0"
-    },
-    "ebenezer": {
-      "title_en": "Ebenezer",
+    "papertiger": {
+      "title_en": "Paper Tiger",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Paper-Tiger/HO00004538"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004481_556.jpg",
-      "title_ar": "ابينيزار",
-      "synopsis_ar": "في نوفمبر من هذا العام، جوني ديب هو إيبينيزر سكروج. الاسم الذي تعرفه، القصة التي لا تعرفها.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004538_555.jpg",
+      "title_ar": "بريمر تايقر",
+      "synopsis_ar": "يسعى شقيقان إلى الحلم الأمريكي ولكنهما يتورطان في مخطط مافيا روسي خطير يرهب عائلتهما، ويختبران روابطهما عندما تصبح الخيانة ممكنة.",
       "genres_ar": [
-        "خيالي"
+        "جريمة",
+        "إثارة"
       ],
-      "runtime_min": 115,
-      "trailer_youtube_id": "SasmOAYXW68"
+      "runtime_min": 113,
+      "trailer_youtube_id": "8yaUn67lcXM"
+    },
+    "scorpion": {
+      "title_en": "Scorpion",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Scorpion/HO00004564"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004564_059.jpg",
+      "title_ar": "سكوربيان",
+      "synopsis_ar": "يختبئ قاتل وكالة المخابرات المركزية بعد سقوطه في مهمة فاشلة. لحماية ابنته، يجب عليه الإطاحة برئيس الوكالة الذي أوقع به.",
+      "genres_ar": [
+        "أكشن"
+      ],
+      "runtime_min": 91,
+      "trailer_youtube_id": "lbSWfhkULW8"
     },
     "catinthehat": {
       "title_en": "The Cat in the Hat",
@@ -499,66 +484,47 @@
       "runtime_min": 113,
       "trailer_youtube_id": "No84r9sFSuA"
     },
-    "howtorobabank": {
-      "title_en": "How to Rob a Bank",
+    "ebenezer": {
+      "title_en": "Ebenezer",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/How-to-Rob-a-Bank/HO00004406"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004406_303.jpg",
-      "title_ar": "هاو تو روب ا بانك",
-      "synopsis_ar": "في كيفية سرقة بنك، يبث طاقم من لصوص البنوك البارعين في وسائل التواصل الاجتماعي عمليات السطو الجريئة، غير مدركين أن شهرتهم الفيروسية المتنامية وضعتهم في مرمى عميل مخضرم في مكتب التحقيقات الفيدرالي ومهندس برمجيات رائع.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004481_556.jpg",
+      "title_ar": "ابينيزار",
+      "synopsis_ar": "في نوفمبر من هذا العام، جوني ديب هو إيبينيزر سكروج. الاسم الذي تعرفه، القصة التي لا تعرفها.",
       "genres_ar": [
-        "أكشن",
-        "كوميدي"
+        "خيالي"
       ],
-      "runtime_min": 121,
-      "trailer_youtube_id": "EmX0HvSFS4c"
+      "runtime_min": 115,
+      "trailer_youtube_id": "SasmOAYXW68"
     },
-    "omchapter1": {
-      "title_en": "OM: Chapter 1 - Tamil",
-      "languages": [
-        "Tamil"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/OM:-Chapter-1---Tamil/HO00004594"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004594_711.jpg",
-      "title_ar": "اوم جابتر ون-تاميل",
-      "synopsis_ar": "دراما عاطفية تدور أحداثها في عالم قاسي يحكمه منتهكو القانون ومطبقوه على مقربة من بعضهم البعض، حيث يؤدي الجشع والسلطة والفقر إلى إطلاق العنان للقسوة والإجرام والعنف وإراقة الدماء.",
-      "genres_ar": [
-        "أكشن"
-      ],
-      "runtime_min": 178,
-      "trailer_youtube_id": "3Lk8nnKLAVQ"
-    },
-    "aakasamlookatara": {
-      "title_en": "Aakasamlo Oka Tara - Malayalam",
+    "mayanchapter1": {
+      "title_en": "Mayan:Chapter 1 - Malayalam",
       "languages": [
         "Malayalam"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Aakasamlo-Oka-Tara---Malayalam/HO00004595"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Mayan:Chapter-1---Malayalam/HO00004587"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004595_516.jpg",
-      "title_ar": "اكاسواملو اكا تارا",
-      "synopsis_ar": "تحلم فتاة من قرية نائية بأن تصبح رائدة فضاء وترغب في تحدي الصعاب والشكوك من حولها. تلتقي برجل من الطبقة المتوسطة ينضم إليها في الرحلة في دور حاسم.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004587_052.jpg",
+      "title_ar": "مايان : جابتر ١",
+      "synopsis_ar": "مسكون بفقدان ابنته، يحقق ضابط شرطة مخصص في أسرار تقشعر لها الأبدان في منظر ريفي مغطى بالضباب، ويكشف عن عالم يتصادم فيه الرعب الشعبي والعمل المتفجر في فيلم خارق للطبيعة.",
       "genres_ar": [
-        "دراما"
+        "رعب",
+        "غموض",
+        "إثارة"
       ],
-      "runtime_min": 156,
-      "trailer_youtube_id": "HctNT1OakSE"
+      "runtime_min": 137,
+      "trailer_youtube_id": "SBD13C1cU9g"
     },
     "hailmary": {
       "title_en": "Hail Mary - Malayalam",
@@ -577,7 +543,8 @@
       "genres_ar": [
         "إثارة"
       ],
-      "runtime_min": 150
+      "runtime_min": 150,
+      "trailer_youtube_id": "CJYRqnkVbuc"
     }
   }
 }

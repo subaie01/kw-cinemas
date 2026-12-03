@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T22:18:05.854518+00:00",
+  "last_updated": "2026-12-03T03:29:30.896185+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -16,21 +16,22 @@
   },
   "movies": [
     {
-      "id": "wd-Q141539509",
-      "title_ar": "ياه بريم مول ليه - هندي",
-      "title_en": "Yeh Prem Mol Liya - Hindi",
-      "synopsis_ar": "شاب من بلدة صغيرة يسعى لتحقيق أحلام كبيرة في مومباي يقلب التقاليد رأسًا على عقب عندما ينتقل إلى منزل زوجته برفقة عائلته بأكملها - مما يجبر عائلتين متصادمتين على معرفة ما هو الحب الحقيقي،\r\nوما هو الاحترام في الواقع.",
+      "id": "wd-Q139665861",
+      "title_ar": "مااترومن",
+      "title_en": "Maatrubhumi - Hindi",
+      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
       "genres_ar": [
-        "عائلي",
-        "دراما"
+        "أكشن",
+        "دراما",
+        "حربي"
       ],
-      "runtime_min": 172,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004593_841.jpg",
-      "trailer_youtube_id": "6nG8fLO6Kvg",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Yeh%20Prem%20Mol%20Liya%20-%20Hindi%20official%20trailer",
+      "runtime_min": 152,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
+      "trailer_youtube_id": "zRA-whTcz-c",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
       "ratings": {},
-      "imdb_id": "tt38907401",
-      "release_date": "2026-11-27",
+      "imdb_id": "tt27610832",
+      "release_date": "2026-12-04",
       "matched": true,
       "languages": [
         "Hindi"
@@ -38,7 +39,34 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Yeh-Prem-Mol-Liya---Hindi/HO00004593"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q140471519",
+      "title_ar": "ايثا -هندي",
+      "title_en": "Eetha - Hindi",
+      "synopsis_ar": "تتبع فيتاباي نارايانغاونكار، فنانة تاماشا ولافاني الماراثية الشهيرة التي بدأت من بدايات متواضعة لتصبح واحدة من أشهر فنانات المسرح الشعبي في ماهاراشترا.",
+      "genres_ar": [
+        "دراما",
+        "موسيقى"
+      ],
+      "runtime_min": 169,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004614_328.jpg",
+      "trailer_youtube_id": "HSy3bjRFvaA",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt38840418",
+      "release_date": "2026-12-04",
+      "matched": true,
+      "languages": [
+        "Hindi"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Eetha---Hindi/HO00004614"
         }
       ]
     },
@@ -101,7 +129,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed---Arabic/HO00004597"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
         },
         {
           "id": "sky",
@@ -138,10 +166,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/the-hunger-games-sunrise-on-the-reaping/9999001558/NowShowing"
         }
       ]
     },
@@ -202,10 +226,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/i-play-rocky/9999001557/NowShowing"
         }
       ]
     },
@@ -266,42 +286,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Paper-Tiger/HO00004538"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/paper-tiger/9999001562/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q138335503",
-      "title_ar": "Forgotten Island",
-      "title_en": "Forgotten Island",
-      "synopsis_ar": "",
-      "genres_ar": [
-        "فلم بلوغ سن الرشد",
-        "فلم خيال",
-        "فلم مغامرة",
-        "فلم كوميدي"
-      ],
-      "runtime_min": 109,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001556.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Forgotten%20Island%20official%20trailer",
-      "ratings": {
-        "rotten_tomatoes": "95%",
-        "imdb": "7.4"
-      },
-      "imdb_id": "tt36583977",
-      "release_date": "2026-04-15",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Forgotten-Island/HO00004344"
         }
       ]
     },
@@ -316,7 +300,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Monster%20Mia%20official%20trailer",
       "ratings": {
-        "imdb": "6.4"
+        "imdb": "6.3"
       },
       "imdb_id": "tt38807889",
       "release_date": "2026-00-00",
@@ -332,35 +316,6 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q126603999",
-      "title_ar": "How To Rob A Bank",
-      "title_en": "How To Rob A Bank",
-      "synopsis_ar": "",
-      "genres_ar": [
-        "فلم وثائقي",
-        "فلم جريمة"
-      ],
-      "runtime_min": 88,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001552.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=How%20To%20Rob%20A%20Bank%20official%20trailer",
-      "ratings": {
-        "imdb": "6.6"
-      },
-      "imdb_id": "tt32308418",
-      "release_date": "2024-06-05",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/How-to-Rob-a-Bank/HO00004406"
         }
       ]
     },
@@ -417,6 +372,38 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-grin",
+      "title_ar": "قرين",
+      "title_en": "Grin",
+      "synopsis_ar": "على أمل تحسين المزاج، تقرر عائلة فينش لعب لعبة لوحية غامضة تسمى غرين. ما يبدأ كمتعة غير مؤذية سرعان ما يتحول إلى رعب لا يمكن تصوره عندما توقظ اللعبة قوة شريرة مرتبطة بسر رهيب يشاركهم جميعًا.",
+      "genres_ar": [
+        "رعب"
+      ],
+      "runtime_min": 81,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001568.jpg",
+      "trailer_youtube_id": "kDXuGlwmuw0",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Grin%20official%20trailer",
+      "ratings": {
+        "imdb": "5.6"
+      },
+      "imdb_id": "tt6584962",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Grin/HO00004608"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/grin/9999001568/NowShowing"
         }
       ]
     },
@@ -487,64 +474,6 @@
       ]
     },
     {
-      "id": "local-lelabazitkhalis",
-      "title_ar": "ليلة باظت خالص",
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
-      "trailer_youtube_id": "Fsm_PKU8Ut8",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Lela%20Bazit%20Khalis%20%28Egyptian%29%20-%20Arabic%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/lela-bazit-khalis-(egyptian)-arabic/9999001561/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-travellershellsaudi",
-      "title_ar": "Traveller’S Hell (Saudi)",
-      "title_en": "Traveller’S Hell (Saudi)",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Traveller%E2%80%99S%20Hell%20%28Saudi%29%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/traveller’s-hell-(saudi)-arabic/9999001560/NowShowing"
-        }
-      ]
-    },
-    {
       "id": "local-hadoota",
       "title_ar": "Hadoota",
       "title_en": "Hadoota",
@@ -571,6 +500,82 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/hadoota-(egyptian)-arabic/9999001551/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-travellershellsaudi",
+      "title_ar": "Traveller’S Hell (Saudi)",
+      "title_en": "Traveller’S Hell (Saudi)",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Traveller%E2%80%99S%20Hell%20%28Saudi%29%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
+        }
+      ]
+    },
+    {
+      "id": "local-lelabazitkhalis",
+      "title_ar": "ليلة باظت خالص",
+      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
+      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 106,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
+      "trailer_youtube_id": "Fsm_PKU8Ut8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Lela%20Bazit%20Khalis%20%28Egyptian%29%20-%20Arabic%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
+        }
+      ]
+    },
+    {
+      "id": "local-crypto",
+      "title_ar": "Crypto",
+      "title_en": "Crypto",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001554.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
+      "ratings": {
+        "imdb": "5.3"
+      },
+      "imdb_id": "tt8563452",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
         }
       ]
     },
@@ -603,28 +608,28 @@
       ]
     },
     {
-      "id": "local-crypto",
-      "title_ar": "Crypto",
-      "title_en": "Crypto",
+      "id": "local-catinthehat",
+      "title_ar": "The Cat In The Hat",
+      "title_en": "The Cat In The Hat",
       "synopsis_ar": "",
       "genres_ar": [],
       "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001554.jpg",
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001544.jpg",
       "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
       "ratings": {
-        "imdb": "5.3"
+        "imdb": "4.2"
       },
-      "imdb_id": "tt8563452",
+      "imdb_id": "tt0312528",
       "release_date": null,
       "matched": false,
       "languages": [
-        "Arabic"
+        "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Cat-in-the-Hat/HO00004467"
         }
       ]
     },
@@ -655,71 +660,21 @@
       ]
     },
     {
-      "id": "local-catinthehat",
-      "title_ar": "The Cat In The Hat",
-      "title_en": "The Cat In The Hat",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001544.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
-      "ratings": {
-        "imdb": "4.2"
-      },
-      "imdb_id": "tt0312528",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Cat-in-the-Hat/HO00004467"
-        }
-      ]
-    },
-    {
-      "id": "local-omchapter1",
-      "title_ar": "اوم جابتر ون-تاميل",
-      "title_en": "OM: Chapter 1 - Tamil",
-      "synopsis_ar": "دراما عاطفية تدور أحداثها في عالم قاسي يحكمه منتهكو القانون ومطبقوه على مقربة من بعضهم البعض، حيث يؤدي الجشع والسلطة والفقر إلى إطلاق العنان للقسوة والإجرام والعنف وإراقة الدماء.",
+      "id": "local-mayanchapter1",
+      "title_ar": "مايان : جابتر ١",
+      "title_en": "Mayan:Chapter 1 - Malayalam",
+      "synopsis_ar": "مسكون بفقدان ابنته، يحقق ضابط شرطة مخصص في أسرار تقشعر لها الأبدان في منظر ريفي مغطى بالضباب، ويكشف عن عالم يتصادم فيه الرعب الشعبي والعمل المتفجر في فيلم خارق للطبيعة.",
       "genres_ar": [
-        "أكشن"
+        "رعب",
+        "غموض",
+        "إثارة"
       ],
-      "runtime_min": 178,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004594_711.jpg",
-      "trailer_youtube_id": "3Lk8nnKLAVQ",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=OM%3A%20Chapter%201%20-%20Tamil%20official%20trailer",
+      "runtime_min": 137,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004587_052.jpg",
+      "trailer_youtube_id": "SBD13C1cU9g",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Mayan%3AChapter%201%20-%20Malayalam%20official%20trailer",
       "ratings": {},
-      "imdb_id": "tt34515768",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Tamil"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/OM:-Chapter-1---Tamil/HO00004594"
-        }
-      ]
-    },
-    {
-      "id": "local-aakasamlookatara",
-      "title_ar": "اكاسواملو اكا تارا",
-      "title_en": "Aakasamlo Oka Tara - Malayalam",
-      "synopsis_ar": "تحلم فتاة من قرية نائية بأن تصبح رائدة فضاء وترغب في تحدي الصعاب والشكوك من حولها. تلتقي برجل من الطبقة المتوسطة ينضم إليها في الرحلة في دور حاسم.",
-      "genres_ar": [
-        "دراما"
-      ],
-      "runtime_min": 156,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004595_516.jpg",
-      "trailer_youtube_id": "HctNT1OakSE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Aakasamlo%20Oka%20Tara%20-%20Malayalam%20official%20trailer",
-      "ratings": {},
-      "imdb_id": "tt33044571",
+      "imdb_id": "tt40919730",
       "release_date": null,
       "matched": false,
       "languages": [
@@ -728,7 +683,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Aakasamlo-Oka-Tara---Malayalam/HO00004595"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Mayan:Chapter-1---Malayalam/HO00004587"
         }
       ]
     },
