@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:00:47.402641+00:00",
+  "last_updated": "2026-12-05T12:59:49.281747+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -242,7 +242,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20official%20trailer",
       "ratings": {
-        "imdb": "8.8"
+        "imdb": "8.7"
       },
       "imdb_id": "tt45368240",
       "release_date": "2026-09-06",
@@ -329,7 +329,9 @@
       "poster": "https://www.skycinemaskw.com/images/movies/9999001571.jpg",
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Violent%20Night%202%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "6.2"
+      },
       "imdb_id": "tt32432428",
       "release_date": null,
       "matched": false,
