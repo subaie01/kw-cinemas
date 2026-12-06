@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:59:49.281747+00:00",
+  "last_updated": "2026-12-06T12:56:35.752207+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -29,7 +29,9 @@
       "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
       "trailer_youtube_id": "zRA-whTcz-c",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "7.8"
+      },
       "imdb_id": "tt27610832",
       "release_date": "2026-12-04",
       "matched": true,
@@ -56,7 +58,9 @@
       "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004614_328.jpg",
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "9.4"
+      },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
       "matched": true,
@@ -83,7 +87,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Focker%20In%20Law%20official%20trailer",
       "ratings": {
-        "imdb": "6.3"
+        "imdb": "6.3",
+        "rotten_tomatoes": "38%"
       },
       "imdb_id": "tt34966140",
       "release_date": "2026-11-25",
@@ -117,7 +122,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Hexed%20official%20trailer",
       "ratings": {
-        "imdb": "6.6"
+        "imdb": "6.6",
+        "rotten_tomatoes": "69%"
       },
       "imdb_id": "tt38077943",
       "release_date": "2026-11-12",
@@ -154,7 +160,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Hunger%20Games%3A%20Sunrise%20On%20The%20Reaping%20official%20trailer",
       "ratings": {
-        "imdb": "7.4"
+        "imdb": "7.4",
+        "rotten_tomatoes": "67%"
       },
       "imdb_id": "tt32558705",
       "release_date": "2026-10-28",
@@ -214,7 +221,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Play%20Rocky%20official%20trailer",
       "ratings": {
-        "imdb": "8.2"
+        "imdb": "8.2",
+        "rotten_tomatoes": "88%"
       },
       "imdb_id": "tt11995650",
       "release_date": "2026-09-12",
@@ -242,7 +250,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20official%20trailer",
       "ratings": {
-        "imdb": "8.7"
+        "imdb": "8.7",
+        "rotten_tomatoes": "97%"
       },
       "imdb_id": "tt45368240",
       "release_date": "2026-09-06",
@@ -330,7 +339,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Violent%20Night%202%20official%20trailer",
       "ratings": {
-        "imdb": "6.2"
+        "imdb": "6.2",
+        "rotten_tomatoes": "43%"
       },
       "imdb_id": "tt32432428",
       "release_date": null,
@@ -423,7 +433,8 @@
       "trailer_youtube_id": "a6MnpDGufz4",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20official%20trailer",
       "ratings": {
-        "imdb": "8.0"
+        "imdb": "8.0",
+        "rotten_tomatoes": "83%"
       },
       "imdb_id": "tt1160419",
       "release_date": null,
@@ -456,7 +467,8 @@
       "trailer_youtube_id": "TfeQknnCnVI",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Two%20official%20trailer",
       "ratings": {
-        "imdb": "8.4"
+        "imdb": "8.4",
+        "rotten_tomatoes": "92%"
       },
       "imdb_id": "tt15239678",
       "release_date": null,
@@ -566,7 +578,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
       "ratings": {
-        "imdb": "5.3"
+        "imdb": "5.3",
+        "rotten_tomatoes": "17%"
       },
       "imdb_id": "tt8563452",
       "release_date": null,
@@ -620,7 +633,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
       "ratings": {
-        "imdb": "4.2"
+        "imdb": "4.2",
+        "rotten_tomatoes": "11%"
       },
       "imdb_id": "tt0312528",
       "release_date": null,
@@ -702,7 +716,8 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Hail%20Mary%20-%20Malayalam%20official%20trailer",
       "ratings": {
-        "imdb": "6.4"
+        "imdb": "6.4",
+        "rotten_tomatoes": "73%"
       },
       "imdb_id": "tt0089366",
       "release_date": null,
