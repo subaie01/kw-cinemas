@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T12:56:27.868114+00:00",
+  "scraped_at": "2026-12-07T14:46:33.356990+00:00",
   "failures": [
     "vox"
   ],
@@ -254,6 +254,28 @@
       ],
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
+    },
+    "odyssey": {
+      "title_en": "The Odyssey",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_096.jpg",
+      "title_ar": "ذا اودسي",
+      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات",
+        "خيالي"
+      ],
+      "runtime_min": 172,
+      "trailer_youtube_id": "V8HyNO6VKTg"
     },
     "hungergamessunriseonthereaping": {
       "title_en": "The Hunger Games: Sunrise on the Reaping",

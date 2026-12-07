@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:56:35.752207+00:00",
+  "last_updated": "2026-12-07T14:46:41.195315+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -30,7 +30,7 @@
       "trailer_youtube_id": "zRA-whTcz-c",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "7.8"
+        "imdb": "8.7"
       },
       "imdb_id": "tt27610832",
       "release_date": "2026-12-04",
@@ -59,7 +59,7 @@
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "9.4"
+        "imdb": "9.2"
       },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
@@ -87,7 +87,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Focker%20In%20Law%20official%20trailer",
       "ratings": {
-        "imdb": "6.3",
+        "imdb": "6.4",
         "rotten_tomatoes": "38%"
       },
       "imdb_id": "tt34966140",
@@ -263,6 +263,39 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/You-Can-See-Everything/HO00004581"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q131547207",
+      "title_ar": "الأوديسة",
+      "title_en": "The Odyssey",
+      "synopsis_ar": "الأوديسة هو فلم فنتازيا وحركة ملحمي صدر عام 2026، كتبه وأخرجه كريستوفر نولان، وشارك في إنتاجه مع زوجته إيما توماس من خلال شركة سينكوبي. يقتبس الفلم ملحمة الأوديسة الإغريقية للشاعر هوميروس، ويتتبع رحلة أوديسيوس — ملك إيثاكا الإغريقي — الذي يؤديه مات ديمون أثناء سعيه للعودة إلى وطنه بعد انتهاء حرب طروادة، وما يواجهه خلال رحلته من أخطار وكائنات أسطورية، بينما يحاول لمّ شمله بزوجته بينيلوبي، التي تؤدي دورها آن هاثاواي. يضم طاقم التمثيل أيضًا كلًا من توم هولاند وروبرت باتينسون ولوبيتا نيونغو وسامانثا مورتن وزيندايا وتشارليز ثيرون.",
+      "genres_ar": [
+        "فلم خيال",
+        "فلم مغامرة",
+        "فلم أكشن",
+        "فلم تاريخي",
+        "فلم ملحمي"
+      ],
+      "runtime_min": 172,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001458.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Odyssey%20official%20trailer",
+      "ratings": {
+        "imdb": "8.3",
+        "rotten_tomatoes": "94%"
+      },
+      "imdb_id": "tt33764258",
+      "release_date": "2026-07-06",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
         }
       ]
     },
