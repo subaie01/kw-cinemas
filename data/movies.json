@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T14:46:41.195315+00:00",
+  "last_updated": "2026-12-08T15:13:31.194664+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -59,7 +59,7 @@
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "9.2"
+        "imdb": "9.1"
       },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
@@ -358,6 +358,81 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-asgoodasdead2",
+      "title_ar": "As Good As Dead 2",
+      "title_en": "As Good As Dead 2",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=As%20Good%20As%20Dead%202%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q141251295",
+      "title_ar": "Bury The Devil",
+      "title_en": "Bury The Devil",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001575.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Bury%20The%20Devil%20official%20trailer",
+      "ratings": {
+        "imdb": "4.2",
+        "rotten_tomatoes": "71%"
+      },
+      "imdb_id": "tt29719182",
+      "release_date": null,
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-aspringinimroz",
+      "title_ar": "A Spring In Imroz",
+      "title_en": "A Spring In Imroz",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001572.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=A%20Spring%20In%20Imroz%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Turkish"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
         }
       ]
     },

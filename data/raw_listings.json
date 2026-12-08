@@ -1,9 +1,48 @@
 {
-  "scraped_at": "2026-12-07T14:46:33.356990+00:00",
+  "scraped_at": "2026-12-08T15:13:21.309045+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
+    "asgoodasdead2": {
+      "title_en": "As Good As Dead 2",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001576.jpg"
+    },
+    "burythedevil": {
+      "title_en": "Bury The Devil",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001575.jpg"
+    },
+    "aspringinimroz": {
+      "title_en": "A Spring In Imroz",
+      "languages": [
+        "Turkish"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001572.jpg"
+    },
     "violentnight2": {
       "title_en": "Violent Night 2",
       "languages": [
