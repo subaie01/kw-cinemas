@@ -1,9 +1,22 @@
 {
-  "scraped_at": "2026-12-08T15:13:21.309045+00:00",
+  "scraped_at": "2026-12-09T17:41:18.170176+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
+    "abovethebelow": {
+      "title_en": "Above The Below",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/above-the-below/9999001577/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001577.jpg"
+    },
     "asgoodasdead2": {
       "title_en": "As Good As Dead 2",
       "languages": [
@@ -11,11 +24,23 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001576.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
+      "title_ar": "إز غود از ديد ٢",
+      "synopsis_ar": "بعد أحداث الفيلم الأول، يتعامل عميل إدارة المخدرات السابق براين مع آثار هزيمة القتلة الذين أرسلهم كابتن شرطة لوس أنجلوس سوني كيلبان لقتله.",
+      "genres_ar": [
+        "أكشن",
+        "إثارة"
+      ],
+      "runtime_min": 101,
+      "trailer_youtube_id": "FgiEjB5c6u8"
     },
     "burythedevil": {
       "title_en": "Bury The Devil",
@@ -24,24 +49,85 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001575.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001575.jpg",
+      "title_ar": "باري ذا ديفل",
+      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
+      "genres_ar": [
+        "رعب",
+        "إثارة"
+      ],
+      "runtime_min": 85,
+      "trailer_youtube_id": "DWVBlgCJ1Ns"
+    },
+    "jumbo": {
+      "title_en": "Jumbo",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Jumbo/HO00004612"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001574.jpg",
+      "title_ar": "جامبو",
+      "synopsis_ar": "يلتقي دون، وهو صبي ممتلئ الجسم يتعرض للتنمر ويُطلق عليه لقب \"جامبو\"، بميري، وهي روح تبحث عن المساعدة للالتقاء بأرواح عائلتها المضطربة، وبعد ذلك تتكشف رحلاتهما معًا.",
+      "genres_ar": [
+        "رسوم متحركة"
+      ],
+      "runtime_min": 101,
+      "trailer_youtube_id": "lZerEXwDOzc"
+    },
+    "sophia": {
+      "title_en": "Sophia- (Arabic)",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/sophia(arabic)/9999001573/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001573.jpg"
     },
     "aspringinimroz": {
-      "title_en": "A Spring In Imroz",
+      "title_en": "A Spring in Imroz - Turkish",
       "languages": [
         "Turkish"
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Spring-in-Imroz---Turkish/HO00004611"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001572.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001572.jpg",
+      "title_ar": "اسبرينغ ان ايمروز - تركي",
+      "synopsis_ar": "يتقاطع مساران مختلفان لشخصين بشكل غير متوقع، ويستكشفان آثار الماضي وإمكانية ولادة الحب من جديد .",
+      "genres_ar": [
+        "رومانسي",
+        "دراما"
+      ],
+      "runtime_min": 89,
+      "trailer_youtube_id": "hTRCAqXucqs"
     },
     "violentnight2": {
       "title_en": "Violent Night 2",
@@ -143,31 +229,6 @@
       "runtime_min": 81,
       "trailer_youtube_id": "kDXuGlwmuw0"
     },
-    "dune": {
-      "title_en": "Dune",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/dune/9999001567/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001567.jpg",
-      "title_ar": "دون",
-      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
-      "genres_ar": [
-        "مغامرات",
-        "خيال علمي"
-      ],
-      "runtime_min": 154,
-      "trailer_youtube_id": "a6MnpDGufz4"
-    },
     "dunepart2": {
       "title_en": "Dune: Part Two",
       "languages": [
@@ -200,24 +261,11 @@
       ],
       "cinemas": [
         {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Monster-Mia/HO00004517"
-        },
-        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001565.jpg",
-      "title_ar": "مونستر ميا",
-      "synopsis_ar": "تصل الطالبة المطرودة ميا وفأرها الأليف كوينتن إلى أكاديمية روتوود، حيث أنها الإنسان الوحيد بين زملاء الوحوش. مع كراهية المدير فان فلاد للبشر، يجب عليها التعاون مع الوحوش لإحباط مخططاته.",
-      "genres_ar": [
-        "رسوم متحركة",
-        "عائلي",
-        "خيالي"
-      ],
-      "runtime_min": 82,
-      "trailer_youtube_id": "vWRIDyj2dXQ"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001565.jpg"
     },
     "fockerinlaw": {
       "title_en": "Focker In Law",
@@ -243,32 +291,6 @@
       "runtime_min": 103,
       "trailer_youtube_id": "W0zuK9mSInM"
     },
-    "hexed": {
-      "title_en": "Hexed - Arabic",
-      "languages": [
-        "Arabic",
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/hexed-/9999001563/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001563.jpg",
-      "title_ar": "هكيسد",
-      "synopsis_ar": "تتعلم مراهقة محرجة وأمها من النوع أ أن خصوصياتها قد تكون قوى سحرية، مما يغير حياتهما ويكشف عن عالم سحري مخفي.",
-      "genres_ar": [
-        "رسوم متحركة",
-        "مغامرات"
-      ],
-      "runtime_min": 109,
-      "trailer_youtube_id": "UPG3R5778Gs"
-    },
     "hadoota": {
       "title_en": "Hadoota (Egyptian) - Arabic",
       "languages": [
@@ -293,28 +315,6 @@
       ],
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
-    },
-    "odyssey": {
-      "title_en": "The Odyssey",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_096.jpg",
-      "title_ar": "ذا اودسي",
-      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات",
-        "خيالي"
-      ],
-      "runtime_min": 172,
-      "trailer_youtube_id": "V8HyNO6VKTg"
     },
     "hungergamessunriseonthereaping": {
       "title_en": "The Hunger Games: Sunrise on the Reaping",
@@ -380,87 +380,48 @@
       "runtime_min": 169,
       "trailer_youtube_id": "HSy3bjRFvaA"
     },
-    "iplayrocky": {
-      "title_en": "I Play Rocky",
+    "odyssey": {
+      "title_en": "The Odyssey",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004527_629.jpg",
-      "title_ar": "اي بلاي روكي",
-      "synopsis_ar": "قصة حقيقية لممثل مجهول يعتقد أنه لم يكن من المفترض أن يكتب روكي فحسب، بل أن يلعب دور روكي بالبوا. في مواجهة الرفض المستمر، يخاطر سيلفستر ستالون بكل شيء، ويرفض التخلي عن الدور القيادي ضد الصعاب المستحيلة.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_096.jpg",
+      "title_ar": "ذا اودسي",
+      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
       "genres_ar": [
-        "سيرة ذاتية",
-        "دراما"
+        "أكشن",
+        "مغامرات",
+        "خيالي"
       ],
-      "runtime_min": 124,
-      "trailer_youtube_id": "M2LcIlzL7DA"
+      "runtime_min": 172,
+      "trailer_youtube_id": "V8HyNO6VKTg"
     },
-    "travellershellsaudi": {
-      "title_en": "Traveller’s Hell (Saudi) - Arabic",
+    "dune": {
+      "title_en": "Dune",
       "languages": [
-        "Arabic"
+        "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004580_934.jpg",
-      "title_ar": "جحيم العابرين",
-      "synopsis_ar": "تصادف فتاة في طريق جبلي معروف بحوادث الإختفاء والقتل، شاب تعطلت سيارته ويطلب منها أن توصله لأقرب محطة ، لتبدأ رحلة ليلية تزداد غرابةً وخطراً مع مرور الوقت.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
+      "title_ar": "دون",
+      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
       "genres_ar": [
-        "null",
-        "غموض"
+        "مغامرات",
+        "خيال علمي"
       ],
-      "runtime_min": 91,
-      "trailer_youtube_id": "IRBuXuZBdmo"
-    },
-    "lelabazitkhalis": {
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
-      "title_ar": "ليلة باظت خالص",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "trailer_youtube_id": "Fsm_PKU8Ut8"
-    },
-    "crypto": {
-      "title_en": "Crypto (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004562_737.jpg",
-      "title_ar": "كريبتو",
-      "synopsis_ar": "قصة قائمة على الشخصيات تدور حول عالم عصابات حيث تتقاطع السلطة والولاء والعواقب في إطار يحمل ً طابعا ً كوميديا ساخراً",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 100,
-      "trailer_youtube_id": "CHbkM6Ybsn0"
+      "runtime_min": 154,
+      "trailer_youtube_id": "a6MnpDGufz4"
     },
     "youcanseeeverything": {
       "title_en": "You Can See Everything",
@@ -483,46 +444,47 @@
       "runtime_min": 175,
       "trailer_youtube_id": "OYJLNiESBGY"
     },
-    "papertiger": {
-      "title_en": "Paper Tiger",
+    "iplayrocky": {
+      "title_en": "I Play Rocky",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Paper-Tiger/HO00004538"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004538_555.jpg",
-      "title_ar": "بريمر تايقر",
-      "synopsis_ar": "يسعى شقيقان إلى الحلم الأمريكي ولكنهما يتورطان في مخطط مافيا روسي خطير يرهب عائلتهما، ويختبران روابطهما عندما تصبح الخيانة ممكنة.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004527_629.jpg",
+      "title_ar": "اي بلاي روكي",
+      "synopsis_ar": "قصة حقيقية لممثل مجهول يعتقد أنه لم يكن من المفترض أن يكتب روكي فحسب، بل أن يلعب دور روكي بالبوا. في مواجهة الرفض المستمر، يخاطر سيلفستر ستالون بكل شيء، ويرفض التخلي عن الدور القيادي ضد الصعاب المستحيلة.",
       "genres_ar": [
-        "جريمة",
-        "إثارة"
+        "سيرة ذاتية",
+        "دراما"
       ],
-      "runtime_min": 113,
-      "trailer_youtube_id": "8yaUn67lcXM"
+      "runtime_min": 124,
+      "trailer_youtube_id": "M2LcIlzL7DA"
     },
-    "scorpion": {
-      "title_en": "Scorpion",
+    "hexed": {
+      "title_en": "Hexed",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Scorpion/HO00004564"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004564_059.jpg",
-      "title_ar": "سكوربيان",
-      "synopsis_ar": "يختبئ قاتل وكالة المخابرات المركزية بعد سقوطه في مهمة فاشلة. لحماية ابنته، يجب عليه الإطاحة برئيس الوكالة الذي أوقع به.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004468_306.jpg",
+      "title_ar": "هكيسد",
+      "synopsis_ar": "تتعلم مراهقة محرجة وأمها من النوع أ أن خصوصياتها قد تكون قوى سحرية، مما يغير حياتهما ويكشف عن عالم سحري مخفي.",
       "genres_ar": [
-        "أكشن"
+        "رسوم متحركة",
+        "مغامرات"
       ],
-      "runtime_min": 91,
-      "trailer_youtube_id": "lbSWfhkULW8"
+      "runtime_min": 109,
+      "trailer_youtube_id": "UPG3R5778Gs"
     },
     "catinthehat": {
       "title_en": "The Cat in the Hat",
@@ -545,6 +507,67 @@
       "runtime_min": 113,
       "trailer_youtube_id": "No84r9sFSuA"
     },
+    "crypto": {
+      "title_en": "Crypto (Egyptian) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004562_737.jpg",
+      "title_ar": "كريبتو",
+      "synopsis_ar": "قصة قائمة على الشخصيات تدور حول عالم عصابات حيث تتقاطع السلطة والولاء والعواقب في إطار يحمل ً طابعا ً كوميديا ساخراً",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 100,
+      "trailer_youtube_id": "CHbkM6Ybsn0"
+    },
+    "lelabazitkhalis": {
+      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
+      "title_ar": "ليلة باظت خالص",
+      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 106,
+      "trailer_youtube_id": "Fsm_PKU8Ut8"
+    },
+    "travellershellsaudi": {
+      "title_en": "Traveller’s Hell (Saudi) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004580_934.jpg",
+      "title_ar": "جحيم العابرين",
+      "synopsis_ar": "تصادف فتاة في طريق جبلي معروف بحوادث الإختفاء والقتل، شاب تعطلت سيارته ويطلب منها أن توصله لأقرب محطة ، لتبدأ رحلة ليلية تزداد غرابةً وخطراً مع مرور الوقت.",
+      "genres_ar": [
+        "null",
+        "غموض"
+      ],
+      "runtime_min": 91,
+      "trailer_youtube_id": "IRBuXuZBdmo"
+    },
     "ebenezer": {
       "title_en": "Ebenezer",
       "languages": [
@@ -564,6 +587,46 @@
       ],
       "runtime_min": 115,
       "trailer_youtube_id": "SasmOAYXW68"
+    },
+    "scorpion": {
+      "title_en": "Scorpion",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Scorpion/HO00004564"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004564_059.jpg",
+      "title_ar": "سكوربيان",
+      "synopsis_ar": "يختبئ قاتل وكالة المخابرات المركزية بعد سقوطه في مهمة فاشلة. لحماية ابنته، يجب عليه الإطاحة برئيس الوكالة الذي أوقع به.",
+      "genres_ar": [
+        "أكشن"
+      ],
+      "runtime_min": 91,
+      "trailer_youtube_id": "lbSWfhkULW8"
+    },
+    "hailmary": {
+      "title_en": "Hail Mary - Malayalam",
+      "languages": [
+        "Malayalam"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
+      "title_ar": "هايل مايري",
+      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
+      "genres_ar": [
+        "إثارة"
+      ],
+      "runtime_min": 150,
+      "trailer_youtube_id": "CJYRqnkVbuc"
     },
     "mayanchapter1": {
       "title_en": "Mayan:Chapter 1 - Malayalam",
@@ -586,26 +649,6 @@
       ],
       "runtime_min": 137,
       "trailer_youtube_id": "SBD13C1cU9g"
-    },
-    "hailmary": {
-      "title_en": "Hail Mary - Malayalam",
-      "languages": [
-        "Malayalam"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
-      "title_ar": "هايل مايري",
-      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
-      "genres_ar": [
-        "إثارة"
-      ],
-      "runtime_min": 150,
-      "trailer_youtube_id": "CJYRqnkVbuc"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T15:13:31.194664+00:00",
+  "last_updated": "2026-12-09T17:41:30.275834+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -15,6 +15,36 @@
     }
   },
   "movies": [
+    {
+      "id": "wd-Q125822675",
+      "title_ar": "Above The Below",
+      "title_en": "Above The Below",
+      "synopsis_ar": "",
+      "genres_ar": [
+        "فلم البقاء على قيد الحياة",
+        "فلم إثارة"
+      ],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
+      "ratings": {
+        "imdb": "4.5",
+        "rotten_tomatoes": "29%"
+      },
+      "imdb_id": "tt29634374",
+      "release_date": "2026-12-04",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/above-the-below/9999001577/NowShowing"
+        }
+      ]
+    },
     {
       "id": "wd-Q139665861",
       "title_ar": "مااترومن",
@@ -129,17 +159,12 @@
       "release_date": "2026-11-12",
       "matched": true,
       "languages": [
-        "Arabic",
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/hexed-/9999001563/NowShowing"
         }
       ]
     },
@@ -300,38 +325,6 @@
       ]
     },
     {
-      "id": "wd-Q134708172",
-      "title_ar": "نمر من ورق",
-      "title_en": "Paper Tiger",
-      "synopsis_ar": "نمر من ورق هو فلم جريمة درامي صدر عام 2026، كتبه وأخرجه جيمس غراي، وهو إنتاج مشترك بين الولايات المتحدة والبرازيل وإيطاليا، ومن بطولة آدم درايفر وسكارليت جوهانسون ومايلز تيلر. تدور أحداثه حول عائلة في نيويورك تتورط مع المافيا الروسية.",
-      "genres_ar": [
-        "فلم دراما وجريمة",
-        "فلم جريمة",
-        "فلم نوار",
-        "فيلم عصابات"
-      ],
-      "runtime_min": 115,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001562.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Paper%20Tiger%20official%20trailer",
-      "ratings": {
-        "rotten_tomatoes": "86%",
-        "imdb": "7.0"
-      },
-      "imdb_id": "tt34385689",
-      "release_date": "2026-05-16",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Paper-Tiger/HO00004538"
-        }
-      ]
-    },
-    {
       "id": "wd-Q140602704",
       "title_ar": "Monster Mia",
       "title_en": "Monster Mia",
@@ -352,12 +345,40 @@
       ],
       "cinemas": [
         {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q131543063",
+      "title_ar": "جامبو",
+      "title_en": "Jumbo",
+      "synopsis_ar": "يلتقي دون، وهو صبي ممتلئ الجسم يتعرض للتنمر ويُطلق عليه لقب \"جامبو\"، بميري، وهي روح تبحث عن المساعدة للالتقاء بأرواح عائلتها المضطربة، وبعد ذلك تتكشف رحلاتهما معًا.",
+      "genres_ar": [
+        "رسوم متحركة"
+      ],
+      "runtime_min": 102,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001574.jpg",
+      "trailer_youtube_id": "lZerEXwDOzc",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumbo%20official%20trailer",
+      "ratings": {
+        "imdb": "7.7"
+      },
+      "imdb_id": "tt27433995",
+      "release_date": "2025-03-31",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Monster-Mia/HO00004517"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Jumbo/HO00004612"
         },
         {
           "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
+          "booking_url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574/NowShowing"
         }
       ]
     },
@@ -379,6 +400,10 @@
         "English"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
@@ -407,8 +432,36 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-sophia",
+      "title_ar": "Sophia- (Arabic)",
+      "title_en": "Sophia- (Arabic)",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001573.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Sophia-%20%28Arabic%29%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/sophia(arabic)/9999001573/NowShowing"
         }
       ]
     },
@@ -430,6 +483,10 @@
         "Turkish"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Spring-in-Imroz---Turkish/HO00004611"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
@@ -528,40 +585,6 @@
       ]
     },
     {
-      "id": "local-dune",
-      "title_ar": "دون",
-      "title_en": "Dune",
-      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
-      "genres_ar": [
-        "مغامرات",
-        "خيال علمي"
-      ],
-      "runtime_min": 154,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
-      "trailer_youtube_id": "a6MnpDGufz4",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20official%20trailer",
-      "ratings": {
-        "imdb": "8.0",
-        "rotten_tomatoes": "83%"
-      },
-      "imdb_id": "tt1160419",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/dune/9999001567/NowShowing"
-        }
-      ]
-    },
-    {
       "id": "local-dunepart2",
       "title_ar": "دوون الجزء الثاني",
       "title_en": "Dune: Part Two",
@@ -626,17 +649,77 @@
       ]
     },
     {
-      "id": "local-travellershellsaudi",
-      "title_ar": "Traveller’S Hell (Saudi)",
-      "title_en": "Traveller’S Hell (Saudi)",
+      "id": "local-dune",
+      "title_ar": "دون",
+      "title_en": "Dune",
+      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
+      "genres_ar": [
+        "مغامرات",
+        "خيال علمي"
+      ],
+      "runtime_min": 154,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
+      "trailer_youtube_id": "a6MnpDGufz4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20official%20trailer",
+      "ratings": {
+        "imdb": "8.0",
+        "rotten_tomatoes": "83%"
+      },
+      "imdb_id": "tt1160419",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
+        }
+      ]
+    },
+    {
+      "id": "local-catinthehat",
+      "title_ar": "The Cat In The Hat",
+      "title_en": "The Cat In The Hat",
       "synopsis_ar": "",
       "genres_ar": [],
       "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001544.jpg",
       "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Traveller%E2%80%99S%20Hell%20%28Saudi%29%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
+      "ratings": {
+        "imdb": "4.2",
+        "rotten_tomatoes": "11%"
+      },
+      "imdb_id": "tt0312528",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Cat-in-the-Hat/HO00004467"
+        }
+      ]
+    },
+    {
+      "id": "local-crypto",
+      "title_ar": "Crypto",
+      "title_en": "Crypto",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001554.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
+      "ratings": {
+        "imdb": "5.3",
+        "rotten_tomatoes": "17%"
+      },
+      "imdb_id": "tt8563452",
       "release_date": null,
       "matched": false,
       "languages": [
@@ -645,7 +728,7 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
         }
       ]
     },
@@ -676,20 +759,17 @@
       ]
     },
     {
-      "id": "local-crypto",
-      "title_ar": "Crypto",
-      "title_en": "Crypto",
+      "id": "local-travellershellsaudi",
+      "title_ar": "Traveller’S Hell (Saudi)",
+      "title_en": "Traveller’S Hell (Saudi)",
       "synopsis_ar": "",
       "genres_ar": [],
       "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001554.jpg",
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
       "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
-      "ratings": {
-        "imdb": "5.3",
-        "rotten_tomatoes": "17%"
-      },
-      "imdb_id": "tt8563452",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Traveller%E2%80%99S%20Hell%20%28Saudi%29%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
       "release_date": null,
       "matched": false,
       "languages": [
@@ -698,7 +778,33 @@
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
+        }
+      ]
+    },
+    {
+      "id": "local-ebenezer",
+      "title_ar": "Ebenezer",
+      "title_en": "Ebenezer",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001550.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Ebenezer%20official%20trailer",
+      "ratings": {
+        "imdb": "5.6"
+      },
+      "imdb_id": "tt0133727",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
         }
       ]
     },
@@ -731,55 +837,31 @@
       ]
     },
     {
-      "id": "local-catinthehat",
-      "title_ar": "The Cat In The Hat",
-      "title_en": "The Cat In The Hat",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001544.jpg",
+      "id": "local-hailmary",
+      "title_ar": "هايل مايري",
+      "title_en": "Hail Mary - Malayalam",
+      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
+      "genres_ar": [
+        "إثارة"
+      ],
+      "runtime_min": 150,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
       "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Hail%20Mary%20-%20Malayalam%20official%20trailer",
       "ratings": {
-        "imdb": "4.2",
-        "rotten_tomatoes": "11%"
+        "imdb": "6.4",
+        "rotten_tomatoes": "73%"
       },
-      "imdb_id": "tt0312528",
+      "imdb_id": "tt0089366",
       "release_date": null,
       "matched": false,
       "languages": [
-        "English"
+        "Malayalam"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Cat-in-the-Hat/HO00004467"
-        }
-      ]
-    },
-    {
-      "id": "local-ebenezer",
-      "title_ar": "Ebenezer",
-      "title_en": "Ebenezer",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001550.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Ebenezer%20official%20trailer",
-      "ratings": {
-        "imdb": "5.6"
-      },
-      "imdb_id": "tt0133727",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
         }
       ]
     },
@@ -808,35 +890,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Mayan:Chapter-1---Malayalam/HO00004587"
-        }
-      ]
-    },
-    {
-      "id": "local-hailmary",
-      "title_ar": "هايل مايري",
-      "title_en": "Hail Mary - Malayalam",
-      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
-      "genres_ar": [
-        "إثارة"
-      ],
-      "runtime_min": 150,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hail%20Mary%20-%20Malayalam%20official%20trailer",
-      "ratings": {
-        "imdb": "6.4",
-        "rotten_tomatoes": "73%"
-      },
-      "imdb_id": "tt0089366",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Malayalam"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
         }
       ]
     }
