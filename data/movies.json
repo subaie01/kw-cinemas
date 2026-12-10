@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T17:41:30.275834+00:00",
+  "last_updated": "2026-12-10T19:18:04.871311+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -29,7 +29,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
       "ratings": {
-        "imdb": "4.5",
+        "imdb": "4.6",
         "rotten_tomatoes": "29%"
       },
       "imdb_id": "tt29634374",
@@ -60,7 +60,7 @@
       "trailer_youtube_id": "zRA-whTcz-c",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "8.7"
+        "imdb": "8.5"
       },
       "imdb_id": "tt27610832",
       "release_date": "2026-12-04",
@@ -89,7 +89,7 @@
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "9.1"
+        "imdb": "9.0"
       },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
@@ -130,10 +130,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Focker-in-Law/HO00004402"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/focker-in-law/9999001564/NowShowing"
         }
       ]
     },
@@ -225,10 +221,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/maserati-the-brothers/9999001569/NowShowing"
         }
       ]
     },
@@ -321,32 +313,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q140602704",
-      "title_ar": "Monster Mia",
-      "title_en": "Monster Mia",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001565.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Monster%20Mia%20official%20trailer",
-      "ratings": {
-        "imdb": "6.3"
-      },
-      "imdb_id": "tt38807889",
-      "release_date": "2026-00-00",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565/NowShowing"
         }
       ]
     },
@@ -525,100 +491,6 @@
       ]
     },
     {
-      "id": "local-spidermanbrandnewbrandnewday",
-      "title_ar": "Spider Man: (Brand New) Brand New Day",
-      "title_en": "Spider Man: (Brand New) Brand New Day",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001570.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Spider%20Man%3A%20%28Brand%20New%29%20Brand%20New%20Day%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Spider-Man:-(Brand-New)-Brand-New-Day/HO00004599"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-grin",
-      "title_ar": "قرين",
-      "title_en": "Grin",
-      "synopsis_ar": "على أمل تحسين المزاج، تقرر عائلة فينش لعب لعبة لوحية غامضة تسمى غرين. ما يبدأ كمتعة غير مؤذية سرعان ما يتحول إلى رعب لا يمكن تصوره عندما توقظ اللعبة قوة شريرة مرتبطة بسر رهيب يشاركهم جميعًا.",
-      "genres_ar": [
-        "رعب"
-      ],
-      "runtime_min": 81,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001568.jpg",
-      "trailer_youtube_id": "kDXuGlwmuw0",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Grin%20official%20trailer",
-      "ratings": {
-        "imdb": "5.6"
-      },
-      "imdb_id": "tt6584962",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Grin/HO00004608"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/grin/9999001568/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-dunepart2",
-      "title_ar": "دوون الجزء الثاني",
-      "title_en": "Dune: Part Two",
-      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 162,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
-      "trailer_youtube_id": "TfeQknnCnVI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Two%20official%20trailer",
-      "ratings": {
-        "imdb": "8.4",
-        "rotten_tomatoes": "92%"
-      },
-      "imdb_id": "tt15239678",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-two/9999001566/NowShowing"
-        }
-      ]
-    },
-    {
       "id": "local-hadoota",
       "title_ar": "Hadoota",
       "title_en": "Hadoota",
@@ -649,6 +521,30 @@
       ]
     },
     {
+      "id": "local-spidermanbrandnewbrandnewday",
+      "title_ar": "Spider Man: (Brand New) Brand New Day",
+      "title_en": "Spider Man: (Brand New) Brand New Day",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001570.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Spider%20Man%3A%20%28Brand%20New%29%20Brand%20New%20Day%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Spider-Man:-(Brand-New)-Brand-New-Day/HO00004599"
+        }
+      ]
+    },
+    {
       "id": "local-dune",
       "title_ar": "دون",
       "title_en": "Dune",
@@ -675,6 +571,36 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
+        }
+      ]
+    },
+    {
+      "id": "local-dunepart2",
+      "title_ar": "دوون الجزء الثاني",
+      "title_en": "Dune: Part Two",
+      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 162,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
+      "trailer_youtube_id": "TfeQknnCnVI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Two%20official%20trailer",
+      "ratings": {
+        "imdb": "8.4",
+        "rotten_tomatoes": "92%"
+      },
+      "imdb_id": "tt15239678",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
         }
       ]
     },
@@ -805,34 +731,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
-        }
-      ]
-    },
-    {
-      "id": "local-scorpion",
-      "title_ar": "سكوربيان",
-      "title_en": "Scorpion",
-      "synopsis_ar": "يختبئ قاتل وكالة المخابرات المركزية بعد سقوطه في مهمة فاشلة. لحماية ابنته، يجب عليه الإطاحة برئيس الوكالة الذي أوقع به.",
-      "genres_ar": [
-        "أكشن"
-      ],
-      "runtime_min": 91,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004564_059.jpg",
-      "trailer_youtube_id": "lbSWfhkULW8",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Scorpion%20official%20trailer",
-      "ratings": {
-        "imdb": "7.1"
-      },
-      "imdb_id": "tt3514324",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Scorpion/HO00004564"
         }
       ]
     },
