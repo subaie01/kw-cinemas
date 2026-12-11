@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:18:04.871311+00:00",
+  "last_updated": "2026-12-11T20:31:33.937388+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -29,7 +29,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
       "ratings": {
-        "imdb": "4.6",
+        "imdb": "4.5",
         "rotten_tomatoes": "29%"
       },
       "imdb_id": "tt29634374",
@@ -117,7 +117,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Focker%20In%20Law%20official%20trailer",
       "ratings": {
-        "imdb": "6.4",
+        "imdb": "6.3",
         "rotten_tomatoes": "38%"
       },
       "imdb_id": "tt34966140",
