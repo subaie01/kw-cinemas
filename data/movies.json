@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T20:31:33.937388+00:00",
+  "last_updated": "2026-12-12T19:20:14.851818+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -29,7 +29,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
       "ratings": {
-        "imdb": "4.5",
+        "imdb": "4.6",
         "rotten_tomatoes": "29%"
       },
       "imdb_id": "tt29634374",
@@ -60,7 +60,7 @@
       "trailer_youtube_id": "zRA-whTcz-c",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "8.5"
+        "imdb": "8.4"
       },
       "imdb_id": "tt27610832",
       "release_date": "2026-12-04",
@@ -89,7 +89,7 @@
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "9.0"
+        "imdb": "8.9"
       },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
