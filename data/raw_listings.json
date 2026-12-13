@@ -1,21 +1,34 @@
 {
-  "scraped_at": "2026-12-12T19:20:06.230946+00:00",
+  "scraped_at": "2026-12-13T18:52:49.189716+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
-    "abovethebelow": {
-      "title_en": "Above The Below",
+    "avengersdoomsday": {
+      "title_en": "Avengers: Doomsday",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/above-the-below/9999001577/NowShowing"
+          "booking_url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001577.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001580.jpg"
+    },
+    "dunepart3": {
+      "title_en": "Dune: Part Three",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001579.jpg"
     },
     "asgoodasdead2": {
       "title_en": "As Good As Dead 2",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T19:20:14.851818+00:00",
+  "last_updated": "2026-12-13T18:53:02.894224+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -16,24 +16,23 @@
   },
   "movies": [
     {
-      "id": "wd-Q125822675",
-      "title_ar": "Above The Below",
-      "title_en": "Above The Below",
-      "synopsis_ar": "",
+      "id": "wd-Q113244839",
+      "title_ar": "المنتقمون: يوم القيامة",
+      "title_en": "Avengers: Doomsday",
+      "synopsis_ar": "المنتقمون: يوم القيامة فلم أبطال خارقين أمريكي قادم، يستند إلى فريق المنتقمين من قصص مارفل المصورة. أنتجته استوديوهات مارفل، ووزعته والت ديزني ستوديوز موشن بيكتشرز، ويُعدّ تكملة لفلم المنتقمون: نهاية اللعبة (2019)، والإصدار التاسع والثلاثين ضمن عالم مارفل السينمائي (MCU). أخرجه الأخوان أنتوني وجو روسو، وكتبه مايكل والدرون وستيفن مكفيلي والثنائي كريس ماكينا وإريك سومرز، ويضم فريقًا تمثيليًّا ضخمًا يقوده روبرت داوني جونيور بدور دكتور دوم. تدور أحداثه حول اتحاد المنتقمين والواكانديين والمنتقمين الجدد والأربعة المذهلين ورجال إكس القادمين من أكوان مختلفة لمواجهة دكتور دوم في خضم انهيار الكون المتعدد.",
       "genres_ar": [
-        "فلم البقاء على قيد الحياة",
-        "فلم إثارة"
+        "فلم خيال علمي",
+        "فلم حركة",
+        "فلم مغامرة",
+        "فلم بطل خارق"
       ],
       "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001580.jpg",
       "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
-      "ratings": {
-        "imdb": "4.6",
-        "rotten_tomatoes": "29%"
-      },
-      "imdb_id": "tt29634374",
-      "release_date": "2026-12-04",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt21357150",
+      "release_date": "2026-12-14",
       "matched": true,
       "languages": [
         "English"
@@ -41,7 +40,7 @@
       "cinemas": [
         {
           "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/above-the-below/9999001577/NowShowing"
+          "booking_url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580/NowShowing"
         }
       ]
     },
@@ -60,7 +59,7 @@
       "trailer_youtube_id": "zRA-whTcz-c",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "8.4"
+        "imdb": "8.3"
       },
       "imdb_id": "tt27610832",
       "release_date": "2026-12-04",
@@ -89,7 +88,7 @@
       "trailer_youtube_id": "HSy3bjRFvaA",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
       "ratings": {
-        "imdb": "8.9"
+        "imdb": "9.0"
       },
       "imdb_id": "tt38840418",
       "release_date": "2026-12-04",
@@ -101,6 +100,33 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Eetha---Hindi/HO00004614"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q124714245",
+      "title_ar": "كثيب: الجزء الثالث",
+      "title_en": "Dune: Part Three",
+      "synopsis_ar": "كثيب: الجزء الثالث فلم أوبرا فضاء ملحمي قادم، أخرجه دوني فيلنوف وشارك في كتابته مع برايان ك. فوغان. يستند إلى رواية مسيح كثيب (1969) لفرانك هربرت، ويُعدّ تكملة لفلم كثيب: الجزء الثاني (2024) وثالث أجزاء سلسلة كثيب التي أخرجها فيلنوف. يشارك في بطولته كل من تيموثي شالاميه وريبيكا فيرغسون وجوش برولين وزندايا وخافيير باردم وفلورنس بيو وأنيا تايلور-جوي وجيسون موموا وشارلوت رامبلينغ، الذين يعيدون أدوارهم من الأجزاء السابقة، إلى جانب انضمام إسحاق دو بانكولي وروبرت باتينسون.",
+      "genres_ar": [
+        "فلم ملحمي",
+        "فلم خيال علمي"
+      ],
+      "runtime_min": 150,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001579.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt31378509",
+      "release_date": "2026-12-02",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
         }
       ]
     },
@@ -267,7 +293,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20official%20trailer",
       "ratings": {
-        "imdb": "8.7",
+        "imdb": "8.6",
         "rotten_tomatoes": "97%"
       },
       "imdb_id": "tt45368240",
