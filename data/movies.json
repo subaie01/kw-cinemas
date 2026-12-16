@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:04:23.617485+00:00",
+  "last_updated": "2026-12-16T15:07:48.857718+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -105,35 +105,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q140471519",
-      "title_ar": "ايثا -هندي",
-      "title_en": "Eetha - Hindi",
-      "synopsis_ar": "تتبع فيتاباي نارايانغاونكار، فنانة تاماشا ولافاني الماراثية الشهيرة التي بدأت من بدايات متواضعة لتصبح واحدة من أشهر فنانات المسرح الشعبي في ماهاراشترا.",
-      "genres_ar": [
-        "دراما",
-        "موسيقى"
-      ],
-      "runtime_min": 169,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004614_328.jpg",
-      "trailer_youtube_id": "HSy3bjRFvaA",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Eetha%20-%20Hindi%20official%20trailer",
-      "ratings": {
-        "imdb": "9.1"
-      },
-      "imdb_id": "tt38840418",
-      "release_date": "2026-12-04",
-      "matched": true,
-      "languages": [
-        "Hindi"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Eetha---Hindi/HO00004614"
         }
       ]
     },
@@ -349,6 +320,10 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578/NowShowing"
         }
       ]
     },
@@ -553,32 +528,6 @@
       ]
     },
     {
-      "id": "local-lelabazitkhalis",
-      "title_ar": "ليلة باظت خالص",
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
-      "trailer_youtube_id": "Fsm_PKU8Ut8",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Lela%20Bazit%20Khalis%20%28Egyptian%29%20-%20Arabic%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        }
-      ]
-    },
-    {
       "id": "local-travellershellsaudi",
       "title_ar": "Traveller’S Hell (Saudi)",
       "title_en": "Traveller’S Hell (Saudi)",
@@ -603,28 +552,28 @@
       ]
     },
     {
-      "id": "local-ebenezer",
-      "title_ar": "Ebenezer",
-      "title_en": "Ebenezer",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001550.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Ebenezer%20official%20trailer",
-      "ratings": {
-        "imdb": "5.6"
-      },
-      "imdb_id": "tt0133727",
+      "id": "local-lelabazitkhalis",
+      "title_ar": "ليلة باظت خالص",
+      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
+      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 106,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
+      "trailer_youtube_id": "Fsm_PKU8Ut8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Lela%20Bazit%20Khalis%20%28Egyptian%29%20-%20Arabic%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
       "release_date": null,
       "matched": false,
       "languages": [
-        "English"
+        "Arabic"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
         }
       ]
     },

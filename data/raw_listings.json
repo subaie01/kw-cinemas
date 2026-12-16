@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T00:04:14.984210+00:00",
+  "scraped_at": "2026-12-16T15:07:42.619473+00:00",
   "failures": [
     "vox"
   ],
@@ -54,6 +54,32 @@
       ],
       "runtime_min": 150,
       "trailer_youtube_id": "6cZ8gvXjdgk"
+    },
+    "amousehuntforchristmas": {
+      "title_en": "A Mouse Hunt For Christmas",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001578.jpg",
+      "title_ar": "ا ماوس هانت فور كريسماس",
+      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
+      "genres_ar": [
+        "رسوم متحركة",
+        "أكشن",
+        "عائلي"
+      ],
+      "runtime_min": 79,
+      "trailer_youtube_id": "ahWIT-lcr_M"
     },
     "asgoodasdead2": {
       "title_en": "As Good As Dead 2",
@@ -248,92 +274,6 @@
       "runtime_min": 86,
       "trailer_youtube_id": "tGLRcV3PRDg"
     },
-    "maatrubhumi": {
-      "title_en": "Maatrubhumi - Hindi",
-      "languages": [
-        "Hindi"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
-      "title_ar": "مااترومن",
-      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
-      "genres_ar": [
-        "أكشن",
-        "دراما",
-        "حربي"
-      ],
-      "runtime_min": 152,
-      "trailer_youtube_id": "zRA-whTcz-c"
-    },
-    "eetha": {
-      "title_en": "Eetha - Hindi",
-      "languages": [
-        "Hindi"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Eetha---Hindi/HO00004614"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004614_328.jpg",
-      "title_ar": "ايثا -هندي",
-      "synopsis_ar": "تتبع فيتاباي نارايانغاونكار، فنانة تاماشا ولافاني الماراثية الشهيرة التي بدأت من بدايات متواضعة لتصبح واحدة من أشهر فنانات المسرح الشعبي في ماهاراشترا.",
-      "genres_ar": [
-        "دراما",
-        "موسيقى"
-      ],
-      "runtime_min": 169,
-      "trailer_youtube_id": "HSy3bjRFvaA"
-    },
-    "odyssey": {
-      "title_en": "The Odyssey",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_vzMjTvby.jpg",
-      "title_ar": "ذا اودسي",
-      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات",
-        "خيالي"
-      ],
-      "runtime_min": 172,
-      "trailer_youtube_id": "V8HyNO6VKTg"
-    },
-    "maseratithebrothers": {
-      "title_en": "Maserati: The Brothers",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004516_726.jpg",
-      "title_ar": "ماسارتي : ذا بروذرز",
-      "synopsis_ar": "مازيراتي: الإخوة هي دراما سباقات من إخراج الفائز بجائزة الأوسكار روبرت موريسكو. يتتبع الفيلم ألفيري وبيندو وكارلو مازيراتي من ورشة عمل في بولونيا في عام 1914 إلى طموحهم في أن يصبحوا أول علامة تجارية إيطالية تفوز بسباق إنديانابوليس 500 - وهو إنجاز حققته",
-      "genres_ar": [
-        "رياضي",
-        "دراما"
-      ],
-      "runtime_min": 95,
-      "trailer_youtube_id": "_AN8SLU4jgo"
-    },
     "iplayrocky": {
       "title_en": "I Play Rocky",
       "languages": [
@@ -376,26 +316,6 @@
       "runtime_min": 109,
       "trailer_youtube_id": "UPG3R5778Gs"
     },
-    "lelabazitkhalis": {
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
-      "title_ar": "ليلة باظت خالص",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "trailer_youtube_id": "Fsm_PKU8Ut8"
-    },
     "travellershellsaudi": {
       "title_en": "Traveller’s Hell (Saudi) - Arabic",
       "languages": [
@@ -417,25 +337,90 @@
       "runtime_min": 91,
       "trailer_youtube_id": "IRBuXuZBdmo"
     },
-    "ebenezer": {
-      "title_en": "Ebenezer",
+    "lelabazitkhalis": {
+      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
+      "title_ar": "ليلة باظت خالص",
+      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
+      "genres_ar": [
+        "كوميدي"
+      ],
+      "runtime_min": 106,
+      "trailer_youtube_id": "Fsm_PKU8Ut8"
+    },
+    "maseratithebrothers": {
+      "title_en": "Maserati: The Brothers",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004481_556.jpg",
-      "title_ar": "ابينيزار",
-      "synopsis_ar": "في نوفمبر من هذا العام، جوني ديب هو إيبينيزر سكروج. الاسم الذي تعرفه، القصة التي لا تعرفها.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004516_726.jpg",
+      "title_ar": "ماسارتي : ذا بروذرز",
+      "synopsis_ar": "مازيراتي: الإخوة هي دراما سباقات من إخراج الفائز بجائزة الأوسكار روبرت موريسكو. يتتبع الفيلم ألفيري وبيندو وكارلو مازيراتي من ورشة عمل في بولونيا في عام 1914 إلى طموحهم في أن يصبحوا أول علامة تجارية إيطالية تفوز بسباق إنديانابوليس 500 - وهو إنجاز حققته",
       "genres_ar": [
+        "رياضي",
+        "دراما"
+      ],
+      "runtime_min": 95,
+      "trailer_youtube_id": "_AN8SLU4jgo"
+    },
+    "odyssey": {
+      "title_en": "The Odyssey",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_vzMjTvby.jpg",
+      "title_ar": "ذا اودسي",
+      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
+      "genres_ar": [
+        "أكشن",
+        "مغامرات",
         "خيالي"
       ],
-      "runtime_min": 115,
-      "trailer_youtube_id": "SasmOAYXW68"
+      "runtime_min": 172,
+      "trailer_youtube_id": "V8HyNO6VKTg"
+    },
+    "maatrubhumi": {
+      "title_en": "Maatrubhumi - Hindi",
+      "languages": [
+        "Hindi"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
+      "title_ar": "مااترومن",
+      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
+      "genres_ar": [
+        "أكشن",
+        "دراما",
+        "حربي"
+      ],
+      "runtime_min": 152,
+      "trailer_youtube_id": "zRA-whTcz-c"
     },
     "mayanchapter1": {
       "title_en": "Mayan:Chapter 1 - Malayalam",
@@ -458,28 +443,6 @@
       ],
       "runtime_min": 137,
       "trailer_youtube_id": "SBD13C1cU9g"
-    },
-    "amousehuntforchristmas": {
-      "title_en": "A Mouse Hunt for Christmas",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004602_534.jpg",
-      "title_ar": "ا ماوس هانت فور كريسماس",
-      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
-      "genres_ar": [
-        "رسوم متحركة",
-        "أكشن",
-        "عائلي"
-      ],
-      "runtime_min": 79,
-      "trailer_youtube_id": "ahWIT-lcr_M"
     }
   }
 }
