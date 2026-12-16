@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T20:29:30.442958+00:00",
+  "last_updated": "2026-12-16T00:04:23.617485+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -39,8 +39,42 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Avengers:-Doomsday/HO00004401"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q125822675",
+      "title_ar": "Above The Below",
+      "title_en": "Above The Below",
+      "synopsis_ar": "",
+      "genres_ar": [
+        "فلم البقاء على قيد الحياة",
+        "فلم إثارة"
+      ],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
+      "ratings": {
+        "imdb": "4.6",
+        "rotten_tomatoes": "29%"
+      },
+      "imdb_id": "tt29634374",
+      "release_date": "2026-12-04",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Above-the-Below/HO00004601"
         }
       ]
     },
@@ -125,37 +159,12 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Three/HO00004327"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q135713425",
-      "title_ar": "فوكر إن لو",
-      "title_en": "Focker In Law",
-      "synopsis_ar": "فوكر إن لو هو فلم كوميدي أمريكي قادم، من تأليف وإخراج جون هامبورغ. وهو الجزء الرابع من سلسلة أفلام قابل الوالدين، وتتمة لفلم صغار عائلة فوكرز الصادر عام 2010. ويعود فيه روبرت دي نيرو وبن ستيلر وأوين ويلسون وبليث دانر وتيري بولو لأداء أدوارهم من الأفلام السابقة، فيما تنضم أريانا غراندي إلى طاقم التمثيل.",
-      "genres_ar": [
-        "فلم كوميدي"
-      ],
-      "runtime_min": 105,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001564.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Focker%20In%20Law%20official%20trailer",
-      "ratings": {
-        "imdb": "6.3",
-        "rotten_tomatoes": "38%"
-      },
-      "imdb_id": "tt34966140",
-      "release_date": "2026-11-25",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Focker-in-Law/HO00004402"
         }
       ]
     },
@@ -281,35 +290,6 @@
       ]
     },
     {
-      "id": "wd-Q141336617",
-      "title_ar": "يمكنك رؤية كل شيء",
-      "title_en": "You Can See Everything",
-      "synopsis_ar": "يمكنك رؤية كل شيء هو فلم وثائقي أمريكي صدر عام 2026، من إخراج ناثان فيلدر ولانس أوبنهايم. يتابع الفيلم إليزابيث هولمز، مؤسسة شركة التقنيات الصحية المنحلة ثيرانوس، وشريكها بيلي إيفانز، اللذين دعوا طاقم تصوير إلى توثيق حياتهما بدءا من الأسابيع التي سبقت دخول هولمز سجنا فيدراليا أمريكيا لقضاء عقوبتها بتهمة الاحتيال على المستثمرين.",
-      "genres_ar": [
-        "فلم وثائقي"
-      ],
-      "runtime_min": 174,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001553.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20official%20trailer",
-      "ratings": {
-        "imdb": "8.6",
-        "rotten_tomatoes": "97%"
-      },
-      "imdb_id": "tt45368240",
-      "release_date": "2026-09-06",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/You-Can-See-Everything/HO00004581"
-        }
-      ]
-    },
-    {
       "id": "wd-Q131547207",
       "title_ar": "الأوديسة",
       "title_en": "The Odyssey",
@@ -343,6 +323,36 @@
       ]
     },
     {
+      "id": "wd-Q136563724",
+      "title_ar": "ا ماوس هانت فور كريسماس",
+      "title_en": "A Mouse Hunt for Christmas",
+      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
+      "genres_ar": [
+        "رسوم متحركة",
+        "أكشن",
+        "عائلي"
+      ],
+      "runtime_min": 80,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004602_534.jpg",
+      "trailer_youtube_id": "ahWIT-lcr_M",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=A%20Mouse%20Hunt%20for%20Christmas%20official%20trailer",
+      "ratings": {
+        "imdb": "6.0"
+      },
+      "imdb_id": "tt35727399",
+      "release_date": "2025-11-06",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
+        }
+      ]
+    },
+    {
       "id": "wd-Q131543063",
       "title_ar": "جامبو",
       "title_en": "Jumbo",
@@ -364,10 +374,6 @@
         "English"
       ],
       "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Jumbo/HO00004612"
-        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574/NowShowing"
@@ -547,144 +553,6 @@
       ]
     },
     {
-      "id": "local-spidermanbrandnewbrandnewday",
-      "title_ar": "Spider Man: (Brand New) Brand New Day",
-      "title_en": "Spider Man: (Brand New) Brand New Day",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001570.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Spider%20Man%3A%20%28Brand%20New%29%20Brand%20New%20Day%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Spider-Man:-(Brand-New)-Brand-New-Day/HO00004599"
-        }
-      ]
-    },
-    {
-      "id": "local-dune",
-      "title_ar": "دون",
-      "title_en": "Dune",
-      "synopsis_ar": "فيلم مقتبس من رواية خيال علمي تدور حول ابن لعائلة نبيلة مكلف بحماية العنصر الأكثر قيمة والأكثر حيوية في المجرة.",
-      "genres_ar": [
-        "مغامرات",
-        "خيال علمي"
-      ],
-      "runtime_min": 154,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00001981_539.jpg",
-      "trailer_youtube_id": "a6MnpDGufz4",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20official%20trailer",
-      "ratings": {
-        "imdb": "8.0",
-        "rotten_tomatoes": "83%"
-      },
-      "imdb_id": "tt1160419",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune/HO00001981"
-        }
-      ]
-    },
-    {
-      "id": "local-dunepart2",
-      "title_ar": "دوون الجزء الثاني",
-      "title_en": "Dune: Part Two",
-      "synopsis_ar": "يتحد بول اتريدس مع تشاني وفريمن بينما كان في طريق حرب الانتقامي ضد المتآمرين الذين دمروا عائلته، في مواجهة بين الاختيار بين حب حياته و مصير الكون",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 162,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00002902_334.jpg",
-      "trailer_youtube_id": "TfeQknnCnVI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Two%20official%20trailer",
-      "ratings": {
-        "imdb": "8.4",
-        "rotten_tomatoes": "92%"
-      },
-      "imdb_id": "tt15239678",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Two/HO00002902"
-        }
-      ]
-    },
-    {
-      "id": "local-catinthehat",
-      "title_ar": "The Cat In The Hat",
-      "title_en": "The Cat In The Hat",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001544.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Cat%20In%20The%20Hat%20official%20trailer",
-      "ratings": {
-        "imdb": "4.2",
-        "rotten_tomatoes": "11%"
-      },
-      "imdb_id": "tt0312528",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Cat-in-the-Hat/HO00004467"
-        }
-      ]
-    },
-    {
-      "id": "local-crypto",
-      "title_ar": "Crypto",
-      "title_en": "Crypto",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001554.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Crypto%20official%20trailer",
-      "ratings": {
-        "imdb": "5.3",
-        "rotten_tomatoes": "17%"
-      },
-      "imdb_id": "tt8563452",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Crypto-(Egyptian)---Arabic/HO00004562"
-        }
-      ]
-    },
-    {
       "id": "local-lelabazitkhalis",
       "title_ar": "ليلة باظت خالص",
       "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
@@ -757,35 +625,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Ebenezer/HO00004481"
-        }
-      ]
-    },
-    {
-      "id": "local-hailmary",
-      "title_ar": "هايل مايري",
-      "title_en": "Hail Mary - Malayalam",
-      "synopsis_ar": "تنقلب حياة مادوتشاندران، سائق حافلة مدرسية، رأسًا على عقب عندما تعيد شرطة كيرالا فتح قضية فتاة مفقودة عمرها 23 عامًا.",
-      "genres_ar": [
-        "إثارة"
-      ],
-      "runtime_min": 150,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004610_300.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hail%20Mary%20-%20Malayalam%20official%20trailer",
-      "ratings": {
-        "imdb": "6.4",
-        "rotten_tomatoes": "73%"
-      },
-      "imdb_id": "tt0089366",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Malayalam"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hail-Mary---Malayalam/HO00004610"
         }
       ]
     },
