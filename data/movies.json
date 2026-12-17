@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:07:48.857718+00:00",
+  "last_updated": "2026-12-17T10:48:41.475453+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -204,33 +204,6 @@
       ]
     },
     {
-      "id": "wd-Q131293830",
-      "title_ar": "Maserati: The Brothers",
-      "title_en": "Maserati: The Brothers",
-      "synopsis_ar": "",
-      "genres_ar": [
-        "فلم سيرة ذاتية",
-        "فلم دراما"
-      ],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001569.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Maserati%3A%20The%20Brothers%20official%20trailer",
-      "ratings": {},
-      "imdb_id": "tt33988336",
-      "release_date": "2026-10-15",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
-        }
-      ]
-    },
-    {
       "id": "wd-Q136524973",
       "title_ar": "أنا من سيؤدي دور روكي",
       "title_en": "I Play Rocky",
@@ -257,39 +230,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q131547207",
-      "title_ar": "الأوديسة",
-      "title_en": "The Odyssey",
-      "synopsis_ar": "الأوديسة هو فلم فنتازيا وحركة ملحمي صدر عام 2026، كتبه وأخرجه كريستوفر نولان، وشارك في إنتاجه مع زوجته إيما توماس من خلال شركة سينكوبي. يقتبس الفلم ملحمة الأوديسة الإغريقية للشاعر هوميروس، ويتتبع رحلة أوديسيوس — ملك إيثاكا الإغريقي — الذي يؤديه مات ديمون أثناء سعيه للعودة إلى وطنه بعد انتهاء حرب طروادة، وما يواجهه خلال رحلته من أخطار وكائنات أسطورية، بينما يحاول لمّ شمله بزوجته بينيلوبي، التي تؤدي دورها آن هاثاواي. يضم طاقم التمثيل أيضًا كلًا من توم هولاند وروبرت باتينسون ولوبيتا نيونغو وسامانثا مورتن وزيندايا وتشارليز ثيرون.",
-      "genres_ar": [
-        "فلم خيال",
-        "فلم مغامرة",
-        "فلم أكشن",
-        "فلم تاريخي",
-        "فلم ملحمي"
-      ],
-      "runtime_min": 172,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001458.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Odyssey%20official%20trailer",
-      "ratings": {
-        "imdb": "8.3",
-        "rotten_tomatoes": "94%"
-      },
-      "imdb_id": "tt33764258",
-      "release_date": "2026-07-06",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
         }
       ]
     },
@@ -328,30 +268,28 @@
       ]
     },
     {
-      "id": "wd-Q131543063",
-      "title_ar": "جامبو",
-      "title_en": "Jumbo",
-      "synopsis_ar": "يلتقي دون، وهو صبي ممتلئ الجسم يتعرض للتنمر ويُطلق عليه لقب \"جامبو\"، بميري، وهي روح تبحث عن المساعدة للالتقاء بأرواح عائلتها المضطربة، وبعد ذلك تتكشف رحلاتهما معًا.",
-      "genres_ar": [
-        "رسوم متحركة"
-      ],
-      "runtime_min": 102,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001574.jpg",
-      "trailer_youtube_id": "lZerEXwDOzc",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumbo%20official%20trailer",
+      "id": "local-hadoota",
+      "title_ar": "Hadoota",
+      "title_en": "Hadoota",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001551.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Hadoota%20official%20trailer",
       "ratings": {
-        "imdb": "7.7"
+        "imdb": "8.3"
       },
-      "imdb_id": "tt27433995",
-      "release_date": "2025-03-31",
-      "matched": true,
+      "imdb_id": "tt43638234",
+      "release_date": null,
+      "matched": false,
       "languages": [
-        "English"
+        "Arabic"
       ],
       "cinemas": [
         {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574/NowShowing"
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
         }
       ]
     },
@@ -376,10 +314,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
         }
       ]
     },
@@ -407,173 +341,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-sophia",
-      "title_ar": "Sophia- (Arabic)",
-      "title_en": "Sophia- (Arabic)",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001573.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Sophia-%20%28Arabic%29%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/sophia(arabic)/9999001573/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-aspringinimroz",
-      "title_ar": "A Spring In Imroz",
-      "title_en": "A Spring In Imroz",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001572.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=A%20Spring%20In%20Imroz%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Turkish"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Spring-in-Imroz---Turkish/HO00004611"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-violentnight2",
-      "title_ar": "Violent Night 2",
-      "title_en": "Violent Night 2",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001571.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Violent%20Night%202%20official%20trailer",
-      "ratings": {
-        "imdb": "6.2",
-        "rotten_tomatoes": "43%"
-      },
-      "imdb_id": "tt32432428",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Violent-Night-2/HO00004483"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-hadoota",
-      "title_ar": "Hadoota",
-      "title_en": "Hadoota",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001551.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hadoota%20official%20trailer",
-      "ratings": {
-        "imdb": "8.3"
-      },
-      "imdb_id": "tt43638234",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/hadoota-(egyptian)-arabic/9999001551/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-travellershellsaudi",
-      "title_ar": "Traveller’S Hell (Saudi)",
-      "title_en": "Traveller’S Hell (Saudi)",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001560.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Traveller%E2%80%99S%20Hell%20%28Saudi%29%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
-        }
-      ]
-    },
-    {
-      "id": "local-lelabazitkhalis",
-      "title_ar": "ليلة باظت خالص",
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001561.jpg",
-      "trailer_youtube_id": "Fsm_PKU8Ut8",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Lela%20Bazit%20Khalis%20%28Egyptian%29%20-%20Arabic%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
         }
       ]
     },

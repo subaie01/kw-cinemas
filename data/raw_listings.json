@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T15:07:42.619473+00:00",
+  "scraped_at": "2026-12-17T10:48:37.084522+00:00",
   "failures": [
     "vox"
   ],
@@ -81,132 +81,6 @@
       "runtime_min": 79,
       "trailer_youtube_id": "ahWIT-lcr_M"
     },
-    "asgoodasdead2": {
-      "title_en": "As Good As Dead 2",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
-      "title_ar": "إز غود از ديد ٢",
-      "synopsis_ar": "بعد أحداث الفيلم الأول، يتعامل عميل إدارة المخدرات السابق براين مع آثار هزيمة القتلة الذين أرسلهم كابتن شرطة لوس أنجلوس سوني كيلبان لقتله.",
-      "genres_ar": [
-        "أكشن",
-        "إثارة"
-      ],
-      "runtime_min": 101,
-      "trailer_youtube_id": "FgiEjB5c6u8"
-    },
-    "burythedevil": {
-      "title_en": "Bury The Devil",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001575.jpg",
-      "title_ar": "باري ذا ديفل",
-      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
-      "genres_ar": [
-        "رعب",
-        "إثارة"
-      ],
-      "runtime_min": 85,
-      "trailer_youtube_id": "DWVBlgCJ1Ns"
-    },
-    "jumbo": {
-      "title_en": "Jumbo",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001574.jpg"
-    },
-    "sophia": {
-      "title_en": "Sophia- (Arabic)",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/sophia(arabic)/9999001573/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001573.jpg"
-    },
-    "aspringinimroz": {
-      "title_en": "A Spring in Imroz - Turkish",
-      "languages": [
-        "Turkish"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Spring-in-Imroz---Turkish/HO00004611"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001572.jpg",
-      "title_ar": "اسبرينغ ان ايمروز - تركي",
-      "synopsis_ar": "يتقاطع مساران مختلفان لشخصين بشكل غير متوقع، ويستكشفان آثار الماضي وإمكانية ولادة الحب من جديد .",
-      "genres_ar": [
-        "رومانسي",
-        "دراما"
-      ],
-      "runtime_min": 89,
-      "trailer_youtube_id": "hTRCAqXucqs"
-    },
-    "violentnight2": {
-      "title_en": "Violent Night 2",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Violent-Night-2/HO00004483"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001571.jpg",
-      "title_ar": "فويلنت نايت ٢",
-      "synopsis_ar": "إذا كنت لطيفًا، فستحصل على هدايا من الرجل الكبير. وإذا كنت شقيًا، فستنال العقاب. \r\nولكن عندما ينسى سانتا المعنى الحقيقي لعيد الميلاد، يجد نفسه في قلب مجتمع مركز تسوق نابض بالحياة في حاجة ماسة إلى مساعدته.",
-      "genres_ar": [
-        "أكشن",
-        "كوميدي"
-      ],
-      "runtime_min": 110,
-      "trailer_youtube_id": "2v1tlp9VedM"
-    },
     "hadoota": {
       "title_en": "Hadoota (Egyptian) - Arabic",
       "languages": [
@@ -216,13 +90,9 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/hadoota-(egyptian)-arabic/9999001551/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001551.jpg",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004569_851.jpg",
       "title_ar": "حدوتة",
       "synopsis_ar": "يدور الفيلم حول \"حدوتة\" (أحمد حلمي)، بلطجي في الأربعينيات من عمره، يجد نفسه في ورطة حقيقية عندما يكتشف أنه نسي المكان الذي خَبّأ فيه شاهداً مهماً كان قد خطفه. وللخروج من هذا المأزق، يلجأ إلى أخصائية علاج بالتنويم المغناطيسي (أمينة خليل) لتساعده على استرجا",
       "genres_ar": [
@@ -252,6 +122,48 @@
       ],
       "runtime_min": 158,
       "trailer_youtube_id": "yVyiizh6uNY"
+    },
+    "asgoodasdead2": {
+      "title_en": "As Good As Dead 2",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004588_659.jpg",
+      "title_ar": "إز غود از ديد ٢",
+      "synopsis_ar": "بعد أحداث الفيلم الأول، يتعامل عميل إدارة المخدرات السابق براين مع آثار هزيمة القتلة الذين أرسلهم كابتن شرطة لوس أنجلوس سوني كيلبان لقتله.",
+      "genres_ar": [
+        "أكشن",
+        "إثارة"
+      ],
+      "runtime_min": 101,
+      "trailer_youtube_id": "FgiEjB5c6u8"
+    },
+    "burythedevil": {
+      "title_en": "Bury the Devil",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004508_645.jpg",
+      "title_ar": "باري ذا ديفل",
+      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
+      "genres_ar": [
+        "رعب",
+        "إثارة"
+      ],
+      "runtime_min": 85,
+      "trailer_youtube_id": "DWVBlgCJ1Ns"
     },
     "abovethebelow": {
       "title_en": "Above the Below",
@@ -315,90 +227,6 @@
       ],
       "runtime_min": 109,
       "trailer_youtube_id": "UPG3R5778Gs"
-    },
-    "travellershellsaudi": {
-      "title_en": "Traveller’s Hell (Saudi) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Traveller’s-Hell-(Saudi)---Arabic/HO00004580"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004580_934.jpg",
-      "title_ar": "جحيم العابرين",
-      "synopsis_ar": "تصادف فتاة في طريق جبلي معروف بحوادث الإختفاء والقتل، شاب تعطلت سيارته ويطلب منها أن توصله لأقرب محطة ، لتبدأ رحلة ليلية تزداد غرابةً وخطراً مع مرور الوقت.",
-      "genres_ar": [
-        "null",
-        "غموض"
-      ],
-      "runtime_min": 91,
-      "trailer_youtube_id": "IRBuXuZBdmo"
-    },
-    "lelabazitkhalis": {
-      "title_en": "Lela Bazit Khalis (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Lela-Bazit-Khalis-(Egyptian)---Arabic/HO00004596"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004596_381.jpg",
-      "title_ar": "ليلة باظت خالص",
-      "synopsis_ar": "في إطار كوميدي، يجد علاء نفسه في سباق مع الزمن لجمع 30 ألف جنيه قبل زفافه، الذي يصادف أول أيام عيد الفطر. وبرفقة ابن خالته محمود، قليل الحظ وكثير التخبط، ينطلق في رحلة عبثية عبر شوارع القاهرة وسط أجواء الاحتفالات. لكن سرقة ولقاءات غريبة وأشخاصًا يظهرون من",
-      "genres_ar": [
-        "كوميدي"
-      ],
-      "runtime_min": 106,
-      "trailer_youtube_id": "Fsm_PKU8Ut8"
-    },
-    "maseratithebrothers": {
-      "title_en": "Maserati: The Brothers",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maserati:-The-Brothers/HO00004516"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004516_726.jpg",
-      "title_ar": "ماسارتي : ذا بروذرز",
-      "synopsis_ar": "مازيراتي: الإخوة هي دراما سباقات من إخراج الفائز بجائزة الأوسكار روبرت موريسكو. يتتبع الفيلم ألفيري وبيندو وكارلو مازيراتي من ورشة عمل في بولونيا في عام 1914 إلى طموحهم في أن يصبحوا أول علامة تجارية إيطالية تفوز بسباق إنديانابوليس 500 - وهو إنجاز حققته",
-      "genres_ar": [
-        "رياضي",
-        "دراما"
-      ],
-      "runtime_min": 95,
-      "trailer_youtube_id": "_AN8SLU4jgo"
-    },
-    "odyssey": {
-      "title_en": "The Odyssey",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Odyssey/HO00004251"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004251_vzMjTvby.jpg",
-      "title_ar": "ذا اودسي",
-      "synopsis_ar": "بعد حرب طروادة، يواجه أوديسيوس رحلة خطيرة عائدا إلى إيثاكا، حيث يلتقي بمخلوقات مثل السيكلوبس بوليفيموس، والحوريات، وسيرسي في طريقه.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات",
-        "خيالي"
-      ],
-      "runtime_min": 172,
-      "trailer_youtube_id": "V8HyNO6VKTg"
     },
     "maatrubhumi": {
       "title_en": "Maatrubhumi - Hindi",
