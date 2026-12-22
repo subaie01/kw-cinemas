@@ -1,9 +1,49 @@
 {
-  "scraped_at": "2026-12-21T11:34:15.974396+00:00",
+  "scraped_at": "2026-12-22T11:03:12.615207+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
+    "jumanjiopenworld": {
+      "title_en": "Jumanji: Open World",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/jumanji-open-world/9999001584/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001584.jpg"
+    },
+    "angrybirdsmovie3": {
+      "title_en": "The Angry Birds Movie 3",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3/9999001583/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001583.jpg"
+    },
+    "king": {
+      "title_en": "King",
+      "languages": [
+        "Hindi"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/king-hindi/9999001582/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001582.jpg"
+    },
     "avengersdoomsday": {
       "title_en": "Avengers: Doomsday",
       "languages": [

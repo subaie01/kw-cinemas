@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T11:34:20.201695+00:00",
+  "last_updated": "2026-12-22T11:03:22.175251+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -15,6 +15,33 @@
     }
   },
   "movies": [
+    {
+      "id": "wd-Q128809323",
+      "title_ar": "الطيور الغاضبة الفلم 3",
+      "title_en": "The Angry Birds Movie 3",
+      "synopsis_ar": "الطيور الغاضبة الفلم 3 هو فلم رسوم متحركة كوميدي قادم، مقتبس من سلسلة ألعاب الفيديو «الطيور الغاضبة». وهو ثالث أفلام «الطيور الغاضبة»، بعد الطيور الغاضبة الفلم (2016) والطيور الغاضبة الفلم 2 (2019). الفلم من إخراج جون رايس، وكتابة ثروب فان أورمان. ويعود كلٌّ من جيسون سوديكس وجوش غاد وريتشل بلوم وداني ماكبرايد وأنتوني باديلا وإيان هيكوكس لأداء أدوارهم الصوتية التي قدّموها في الفلمين السابقين. كما ينضم إلى طاقم الأصوات كلٌّ من إيما مايرز وكيكي بالمر وليلي جيمس وتيم روبنسون وووكر سكوبيل وسام ريتشاردسون ومايتري راماكريشنان ونيكي غلاسر ومارسيلو هرنانديز وبسالم ويست وجيمس أوستن جونسون وآنا كاثكارت ومستر بيست وساليش ماتر، بأدوار جديدة.",
+      "genres_ar": [
+        "فلم كوميدي"
+      ],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001583.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt32557122",
+      "release_date": "2026-12-23",
+      "matched": true,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3/9999001583/NowShowing"
+        }
+      ]
+    },
     {
       "id": "wd-Q113244839",
       "title_ar": "المنتقمون: يوم القيامة",
@@ -124,7 +151,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%20official%20trailer",
       "ratings": {
-        "imdb": "7.9"
+        "imdb": "7.8"
       },
       "imdb_id": "tt31378509",
       "release_date": "2026-12-02",
@@ -221,7 +248,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Play%20Rocky%20official%20trailer",
       "ratings": {
-        "imdb": "8.2",
+        "imdb": "8.1",
         "rotten_tomatoes": "88%"
       },
       "imdb_id": "tt11995650",
@@ -268,6 +295,57 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-jumanjiopenworld",
+      "title_ar": "Jumanji: Open World",
+      "title_en": "Jumanji: Open World",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001584.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt26735127",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/jumanji-open-world/9999001584/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-king",
+      "title_ar": "King",
+      "title_en": "King",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001582.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=King%20official%20trailer",
+      "ratings": {
+        "imdb": "9.0",
+        "rotten_tomatoes": "94%"
+      },
+      "imdb_id": "tt0167260",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Hindi"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/king-hindi/9999001582/NowShowing"
         }
       ]
     },
