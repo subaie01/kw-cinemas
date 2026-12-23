@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:03:22.175251+00:00",
+  "last_updated": "2026-12-23T11:13:37.465145+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -16,6 +16,33 @@
   },
   "movies": [
     {
+      "id": "wd-Q142435951",
+      "title_ar": "اثانمانوهارام",
+      "title_en": "Athimanoharam - Malayalam",
+      "synopsis_ar": "يواجه مساعد مفتش الشرطة ضغوطًا متزايدة في العمل بينما يعاني من صعوبات شخصية، مما يجبره على الموازنة بين متطلبات واجبه والتحديات في حياته الخاصة.",
+      "genres_ar": [
+        "إثارة",
+        "دراما"
+      ],
+      "runtime_min": 177,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004586_otSI4J92.jpg",
+      "trailer_youtube_id": "HKE5ZoM2XU8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Athimanoharam%20-%20Malayalam%20official%20trailer",
+      "ratings": {},
+      "imdb_id": "tt37539458",
+      "release_date": "2026-12-24",
+      "matched": true,
+      "languages": [
+        "Malayalam"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Athimanoharam---Malayalam/HO00004586"
+        }
+      ]
+    },
+    {
       "id": "wd-Q128809323",
       "title_ar": "الطيور الغاضبة الفلم 3",
       "title_en": "The Angry Birds Movie 3",
@@ -27,7 +54,9 @@
       "poster": "https://www.skycinemaskw.com/images/movies/9999001583.jpg",
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "5.4"
+      },
       "imdb_id": "tt32557122",
       "release_date": "2026-12-23",
       "matched": true,
@@ -36,6 +65,10 @@
         "English"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Angry-Birds-Movie-3/HO00004400"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3/9999001583/NowShowing"
@@ -58,7 +91,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20official%20trailer",
       "ratings": {
-        "imdb": "6.8"
+        "imdb": "6.7"
       },
       "imdb_id": "tt21357150",
       "release_date": "2026-12-14",
@@ -91,7 +124,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
       "ratings": {
-        "imdb": "4.6",
+        "imdb": "4.5",
         "rotten_tomatoes": "29%"
       },
       "imdb_id": "tt29634374",
@@ -317,6 +350,10 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Jumanji:-Open-world/HO00004528"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/jumanji-open-world/9999001584/NowShowing"
         }
@@ -344,8 +381,43 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/King---Hindi/HO00004306"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/king-hindi/9999001582/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-aloyoonalsaherasaudi",
+      "title_ar": "العيون الساهرة",
+      "title_en": "Al Oyoon Al Sahera (Saudi) - Arabic",
+      "synopsis_ar": "تختفي طفلة في الخامسة من عمرها من أحد المراكز التجارية بالرياض، فيقود محقق لا يزال يعاني من فقدان ابنه رحلة البحث عنها، لتكشف القضية شبكة مخدرات وسرًا عائليًا خطيرًا.",
+      "genres_ar": [
+        "أكشن",
+        "دراما"
+      ],
+      "runtime_min": 87,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "trailer_youtube_id": "1AW1t15lWjk",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Al%20Oyoon%20Al%20Sahera%20%28Saudi%29%20-%20Arabic%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Al-Oyoon-Al-Sahera-(Saudi)---Arabic/HO00004617"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/al-oyoon-al-sahera-(saudi)-arabic/9999001577/NowShowing"
         }
       ]
     },
@@ -423,6 +495,37 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
+        }
+      ]
+    },
+    {
+      "id": "local-dada",
+      "title_ar": "دادا - تليغو",
+      "title_en": "Dada - Telugu",
+      "synopsis_ar": "يغزو زعيم عالم الجريمة الأنيق وغير المتنازل عنه شوارع مومباي الخارجة عن القانون بقوة، ويستخدم عدالته الشديدة المميزة كسلاح لتفكيك عصابة إجرامية مؤسسية قاتلة بشكل منهجي.",
+      "genres_ar": [
+        "أكشن",
+        "جريمة",
+        "دراما"
+      ],
+      "runtime_min": 154,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_Lkk90v3k.jpg",
+      "trailer_youtube_id": "xN5mZGJVUrE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dada%20-%20Telugu%20official%20trailer",
+      "ratings": {
+        "imdb": "8.1",
+        "rotten_tomatoes": "80%"
+      },
+      "imdb_id": "tt25405130",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "Telugu"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
         }
       ]
     },

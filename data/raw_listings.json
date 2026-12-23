@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T11:03:12.615207+00:00",
+  "scraped_at": "2026-12-23T11:13:29.162478+00:00",
   "failures": [
     "vox"
   ],
@@ -11,38 +11,75 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Jumanji:-Open-world/HO00004528"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/jumanji-open-world/9999001584/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001584.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001584.jpg",
+      "title_ar": "جومانجي اوبن ورلد",
+      "synopsis_ar": "في ديسمبر من هذا العام، تم لم شمل دواين جونسون وكيفن هارت وجاك بلاك وكارين جيلان في جومانجي: العالم المفتوح، الدفعة الجديدة المضحكة من سلسلة المغامرات العالمية الناجحة للغاية.",
+      "genres_ar": [
+        "مغامرات",
+        "كوميدي"
+      ],
+      "runtime_min": 119,
+      "trailer_youtube_id": "OrW4WOeKkXU"
     },
     "angrybirdsmovie3": {
-      "title_en": "The Angry Birds Movie 3",
+      "title_en": "The Angry Birds Movie 3 - Arabic",
       "languages": [
         "Arabic",
         "English"
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Angry-Birds-Movie-3/HO00004400"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3/9999001583/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001583.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001583.jpg",
+      "title_ar": "ذا انقري بردس موفي ٣",
+      "synopsis_ar": "في موسم الأعياد هذا، سيواجه أحد الطيور الغاضبة أكبر تحدٍ له حتى الآن، وهو البقاء على قيد الحياة كأب... أثناء إنقاذ العالم!",
+      "genres_ar": [
+        "رسوم متحركة",
+        "أكشن",
+        "مغامرات"
+      ],
+      "runtime_min": 96,
+      "trailer_youtube_id": "BndW4UihBLg"
     },
     "king": {
-      "title_en": "King",
+      "title_en": "King - Hindi",
       "languages": [
         "Hindi"
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/King---Hindi/HO00004306"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/king-hindi/9999001582/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001582.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001582.jpg",
+      "title_ar": "كينج",
+      "synopsis_ar": "يتنقل قاتل مميت في العالم السفلي بينما يواجه صراعات عاطفية عالية المخاطر وعلاقة رومانسية",
+      "genres_ar": [
+        "أكشن",
+        "إثارة"
+      ],
+      "runtime_min": 192,
+      "trailer_youtube_id": "xhlAWUMZbpM"
     },
     "avengersdoomsday": {
       "title_en": "Avengers: Doomsday",
@@ -121,6 +158,31 @@
       "runtime_min": 79,
       "trailer_youtube_id": "ahWIT-lcr_M"
     },
+    "aloyoonalsaherasaudi": {
+      "title_en": "Al Oyoon Al Sahera (Saudi) - Arabic",
+      "languages": [
+        "Arabic"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Al-Oyoon-Al-Sahera-(Saudi)---Arabic/HO00004617"
+        },
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/al-oyoon-al-sahera-(saudi)-arabic/9999001577/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "title_ar": "العيون الساهرة",
+      "synopsis_ar": "تختفي طفلة في الخامسة من عمرها من أحد المراكز التجارية بالرياض، فيقود محقق لا يزال يعاني من فقدان ابنه رحلة البحث عنها، لتكشف القضية شبكة مخدرات وسرًا عائليًا خطيرًا.",
+      "genres_ar": [
+        "أكشن",
+        "دراما"
+      ],
+      "runtime_min": 87,
+      "trailer_youtube_id": "1AW1t15lWjk"
+    },
     "hadoota": {
       "title_en": "Hadoota (Egyptian) - Arabic",
       "languages": [
@@ -141,27 +203,6 @@
       ],
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
-    },
-    "hungergamessunriseonthereaping": {
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004482_918.jpg",
-      "title_ar": "ذا هنقر قايمس: سانرايز اون ذا رايبنق",
-      "synopsis_ar": "تعيد ألعاب الجوع: شروق الشمس على الحصاد زيارة عالم بانيم وتتبع الشاب هايمتش أبرناثي (جوزيف زادا) قبل أربعة وعشرين عامًا من أحداث ألعاب الجوع، بدءًا من صباح يوم جني ألعاب الجوع الخمسين، والمعروفة أيضًا باسم الربع الثاني.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 158,
-      "trailer_youtube_id": "yVyiizh6uNY"
     },
     "asgoodasdead2": {
       "title_en": "As Good As Dead 2",
@@ -184,26 +225,26 @@
       "runtime_min": 101,
       "trailer_youtube_id": "FgiEjB5c6u8"
     },
-    "burythedevil": {
-      "title_en": "Bury the Devil",
+    "hungergamessunriseonthereaping": {
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004508_645.jpg",
-      "title_ar": "باري ذا ديفل",
-      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004482_918.jpg",
+      "title_ar": "ذا هنقر قايمس: سانرايز اون ذا رايبنق",
+      "synopsis_ar": "تعيد ألعاب الجوع: شروق الشمس على الحصاد زيارة عالم بانيم وتتبع الشاب هايمتش أبرناثي (جوزيف زادا) قبل أربعة وعشرين عامًا من أحداث ألعاب الجوع، بدءًا من صباح يوم جني ألعاب الجوع الخمسين، والمعروفة أيضًا باسم الربع الثاني.",
       "genres_ar": [
-        "رعب",
-        "إثارة"
+        "أكشن",
+        "مغامرات"
       ],
-      "runtime_min": 85,
-      "trailer_youtube_id": "DWVBlgCJ1Ns"
+      "runtime_min": 158,
+      "trailer_youtube_id": "yVyiizh6uNY"
     },
     "abovethebelow": {
       "title_en": "Above the Below",
@@ -226,6 +267,27 @@
       "runtime_min": 86,
       "trailer_youtube_id": "tGLRcV3PRDg"
     },
+    "hexed": {
+      "title_en": "Hexed",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004468_306.jpg",
+      "title_ar": "هكيسد",
+      "synopsis_ar": "تتعلم مراهقة محرجة وأمها من النوع أ أن خصوصياتها قد تكون قوى سحرية، مما يغير حياتهما ويكشف عن عالم سحري مخفي.",
+      "genres_ar": [
+        "رسوم متحركة",
+        "مغامرات"
+      ],
+      "runtime_min": 109,
+      "trailer_youtube_id": "UPG3R5778Gs"
+    },
     "iplayrocky": {
       "title_en": "I Play Rocky",
       "languages": [
@@ -247,26 +309,26 @@
       "runtime_min": 124,
       "trailer_youtube_id": "M2LcIlzL7DA"
     },
-    "hexed": {
-      "title_en": "Hexed",
+    "burythedevil": {
+      "title_en": "Bury the Devil",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004468_306.jpg",
-      "title_ar": "هكيسد",
-      "synopsis_ar": "تتعلم مراهقة محرجة وأمها من النوع أ أن خصوصياتها قد تكون قوى سحرية، مما يغير حياتهما ويكشف عن عالم سحري مخفي.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004508_645.jpg",
+      "title_ar": "باري ذا ديفل",
+      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
       "genres_ar": [
-        "رسوم متحركة",
-        "مغامرات"
+        "رعب",
+        "إثارة"
       ],
-      "runtime_min": 109,
-      "trailer_youtube_id": "UPG3R5778Gs"
+      "runtime_min": 85,
+      "trailer_youtube_id": "DWVBlgCJ1Ns"
     },
     "maatrubhumi": {
       "title_en": "Maatrubhumi - Hindi",
@@ -289,6 +351,49 @@
       ],
       "runtime_min": 152,
       "trailer_youtube_id": "zRA-whTcz-c"
+    },
+    "dada": {
+      "title_en": "Dada - Telugu",
+      "languages": [
+        "Telugu"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_Lkk90v3k.jpg",
+      "title_ar": "دادا - تليغو",
+      "synopsis_ar": "يغزو زعيم عالم الجريمة الأنيق وغير المتنازل عنه شوارع مومباي الخارجة عن القانون بقوة، ويستخدم عدالته الشديدة المميزة كسلاح لتفكيك عصابة إجرامية مؤسسية قاتلة بشكل منهجي.",
+      "genres_ar": [
+        "أكشن",
+        "جريمة",
+        "دراما"
+      ],
+      "runtime_min": 154,
+      "trailer_youtube_id": "xN5mZGJVUrE"
+    },
+    "athimanoharam": {
+      "title_en": "Athimanoharam - Malayalam",
+      "languages": [
+        "Malayalam"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Athimanoharam---Malayalam/HO00004586"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004586_otSI4J92.jpg",
+      "title_ar": "اثانمانوهارام",
+      "synopsis_ar": "يواجه مساعد مفتش الشرطة ضغوطًا متزايدة في العمل بينما يعاني من صعوبات شخصية، مما يجبره على الموازنة بين متطلبات واجبه والتحديات في حياته الخاصة.",
+      "genres_ar": [
+        "إثارة",
+        "دراما"
+      ],
+      "runtime_min": 177,
+      "trailer_youtube_id": "HKE5ZoM2XU8"
     },
     "mayanchapter1": {
       "title_en": "Mayan:Chapter 1 - Malayalam",
