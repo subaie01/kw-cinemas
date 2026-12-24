@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:13:37.465145+00:00",
+  "last_updated": "2026-12-24T11:12:58.327910+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -55,7 +55,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%20official%20trailer",
       "ratings": {
-        "imdb": "5.4"
+        "imdb": "5.7"
       },
       "imdb_id": "tt32557122",
       "release_date": "2026-12-23",
@@ -111,66 +111,6 @@
       ]
     },
     {
-      "id": "wd-Q125822675",
-      "title_ar": "Above The Below",
-      "title_en": "Above The Below",
-      "synopsis_ar": "",
-      "genres_ar": [
-        "فلم البقاء على قيد الحياة",
-        "فلم إثارة"
-      ],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Above%20The%20Below%20official%20trailer",
-      "ratings": {
-        "imdb": "4.5",
-        "rotten_tomatoes": "29%"
-      },
-      "imdb_id": "tt29634374",
-      "release_date": "2026-12-04",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Above-the-Below/HO00004601"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q139665861",
-      "title_ar": "مااترومن",
-      "title_en": "Maatrubhumi - Hindi",
-      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
-      "genres_ar": [
-        "أكشن",
-        "دراما",
-        "حربي"
-      ],
-      "runtime_min": 152,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
-      "trailer_youtube_id": "zRA-whTcz-c",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Maatrubhumi%20-%20Hindi%20official%20trailer",
-      "ratings": {
-        "imdb": "8.0"
-      },
-      "imdb_id": "tt27610832",
-      "release_date": "2026-12-04",
-      "matched": true,
-      "languages": [
-        "Hindi"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
-        }
-      ]
-    },
-    {
       "id": "wd-Q124714245",
       "title_ar": "كثيب: الجزء الثالث",
       "title_en": "Dune: Part Three",
@@ -204,100 +144,6 @@
       ]
     },
     {
-      "id": "wd-Q136027913",
-      "title_ar": "حكاية سحر",
-      "title_en": "Hexed",
-      "synopsis_ar": "حكاية سحر هو فلم رسوم متحركة فانتازي كوميدي أمريكي قادم، من إنتاج استوديوهات والت ديزني للرسوم المتحركة. أخرجه فون فيراسونثورن وجيسون هاند، ويشارك في الأداء الصوتي هيلي ستاينفيلد ورشيدة جونز وتريسي أولمان وستيفن فراي. تدور أحداث الفلم حول بيلي (ستاينفيلد)، وهي فتاة مراهقة تكتشف قدرات سحرية تنقلها من الضواحي إلى عالم واسع للساحرات يُدعى هيكسه.",
-      "genres_ar": [
-        "فلم خيال",
-        "فلم كوميدي",
-        "فلم بلوغ سن الرشد"
-      ],
-      "runtime_min": 103,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001563.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hexed%20official%20trailer",
-      "ratings": {
-        "imdb": "6.6",
-        "rotten_tomatoes": "69%"
-      },
-      "imdb_id": "tt38077943",
-      "release_date": "2026-11-12",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q126390739",
-      "title_ar": "مباريات الجوع: شروق الشمس في الحصاد",
-      "title_en": "The Hunger Games: Sunrise On The Reaping",
-      "synopsis_ar": "مباريات الجوع: شروق الشمس في الحصاد هو فلم ديستوبيا أمريكي قادم من إخراج فرانسيس لورنس، وسيناريو بيلي راي ومايكل ليسلي، مقتبس من رواية شروق الشمس في الحصاد (2025) للكاتبة سوزان كولنز. يُعدّ الجزء السادس من سلسلة أفلام مباريات الجوع، وتكملة لفلم مباريات الجوع: أغنية الطيور المغردة والثعابين (2023)، ومقدمة لأحداث فلم مباريات الجوع (2012). يضم طاقم بطولته جوزيف زادا، وجيسي بليمنز، ورالف فاينس، وغلين كلوز، وبن وانغ، وكيران كولكين، وإيل فانينغ، ومكينا جريس، ومايا هوك، وويتني بيك، وكلفين هاريسون جونيور، إلى جانب ليلي تايلور وبيلي بورتر.",
-      "genres_ar": [
-        "فلم دراما",
-        "فلم أكشن",
-        "فلم مغامرة",
-        "فلم خيال علمي",
-        "فيلم ديستوبيا"
-      ],
-      "runtime_min": 158,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001558.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Hunger%20Games%3A%20Sunrise%20On%20The%20Reaping%20official%20trailer",
-      "ratings": {
-        "imdb": "7.4",
-        "rotten_tomatoes": "67%"
-      },
-      "imdb_id": "tt32558705",
-      "release_date": "2026-10-28",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q136524973",
-      "title_ar": "أنا من سيؤدي دور روكي",
-      "title_en": "I Play Rocky",
-      "synopsis_ar": "أنا من سيؤدي دور روكي هو فلم دراما سيرة ذاتية أمريكي قادم، من إخراج بيتر فاريلي وكتابة بيتر غامبل. ويروي مراحل تطوير وإنتاج فلم روكي (1976). يضم طاقم التمثيل أنتوني إيبوليتو في دور سيلفستر ستالون، إلى جانب ستيفان جيمس، وآناصوفيا روب، ومات ديلون، وبي جاي بيرن، وتوبي كيبيل، وتريسي ليتس، وجاي دوبلاس، وروبرت مورغان. من المقرر أن تطرح استوديوهات أمازون إم جي إم الفلم في عدد محدود من دور السينما بالولايات المتحدة في 6 نوفمبر 2026.",
-      "genres_ar": [
-        "فلم دراما",
-        "فلم سيرة ذاتية"
-      ],
-      "runtime_min": 128,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001557.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Play%20Rocky%20official%20trailer",
-      "ratings": {
-        "imdb": "8.1",
-        "rotten_tomatoes": "88%"
-      },
-      "imdb_id": "tt11995650",
-      "release_date": "2026-09-12",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
-        }
-      ]
-    },
-    {
       "id": "wd-Q136563724",
       "title_ar": "ا ماوس هانت فور كريسماس",
       "title_en": "A Mouse Hunt for Christmas",
@@ -324,10 +170,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578/NowShowing"
         }
       ]
     },
@@ -472,33 +314,6 @@
       ]
     },
     {
-      "id": "wd-Q141251295",
-      "title_ar": "Bury The Devil",
-      "title_en": "Bury The Devil",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001575.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Bury%20The%20Devil%20official%20trailer",
-      "ratings": {
-        "imdb": "4.1",
-        "rotten_tomatoes": "71%"
-      },
-      "imdb_id": "tt29719182",
-      "release_date": null,
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
-        }
-      ]
-    },
-    {
       "id": "local-dada",
       "title_ar": "دادا - تليغو",
       "title_en": "Dada - Telugu",
@@ -526,34 +341,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
-        }
-      ]
-    },
-    {
-      "id": "local-mayanchapter1",
-      "title_ar": "مايان : جابتر ١",
-      "title_en": "Mayan:Chapter 1 - Malayalam",
-      "synopsis_ar": "مسكون بفقدان ابنته، يحقق ضابط شرطة مخصص في أسرار تقشعر لها الأبدان في منظر ريفي مغطى بالضباب، ويكشف عن عالم يتصادم فيه الرعب الشعبي والعمل المتفجر في فيلم خارق للطبيعة.",
-      "genres_ar": [
-        "رعب",
-        "غموض",
-        "إثارة"
-      ],
-      "runtime_min": 137,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004587_052.jpg",
-      "trailer_youtube_id": "SBD13C1cU9g",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Mayan%3AChapter%201%20-%20Malayalam%20official%20trailer",
-      "ratings": {},
-      "imdb_id": "tt40919730",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Malayalam"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Mayan:Chapter-1---Malayalam/HO00004587"
         }
       ]
     }

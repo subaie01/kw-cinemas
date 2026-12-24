@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T11:13:29.162478+00:00",
+  "scraped_at": "2026-12-24T11:12:53.808847+00:00",
   "failures": [
     "vox"
   ],
@@ -79,7 +79,7 @@
         "إثارة"
       ],
       "runtime_min": 192,
-      "trailer_youtube_id": "xhlAWUMZbpM"
+      "trailer_youtube_id": "7DbUVbnJdHI"
     },
     "avengersdoomsday": {
       "title_en": "Avengers: Doomsday",
@@ -131,32 +131,6 @@
       ],
       "runtime_min": 150,
       "trailer_youtube_id": "6cZ8gvXjdgk"
-    },
-    "amousehuntforchristmas": {
-      "title_en": "A Mouse Hunt For Christmas",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001578.jpg",
-      "title_ar": "ا ماوس هانت فور كريسماس",
-      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
-      "genres_ar": [
-        "رسوم متحركة",
-        "أكشن",
-        "عائلي"
-      ],
-      "runtime_min": 79,
-      "trailer_youtube_id": "ahWIT-lcr_M"
     },
     "aloyoonalsaherasaudi": {
       "title_en": "Al Oyoon Al Sahera (Saudi) - Arabic",
@@ -225,132 +199,27 @@
       "runtime_min": 101,
       "trailer_youtube_id": "FgiEjB5c6u8"
     },
-    "hungergamessunriseonthereaping": {
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
+    "amousehuntforchristmas": {
+      "title_en": "A Mouse Hunt for Christmas",
       "languages": [
         "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Hunger-Games:-Sunrise-on-the-Reaping/HO00004482"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004482_918.jpg",
-      "title_ar": "ذا هنقر قايمس: سانرايز اون ذا رايبنق",
-      "synopsis_ar": "تعيد ألعاب الجوع: شروق الشمس على الحصاد زيارة عالم بانيم وتتبع الشاب هايمتش أبرناثي (جوزيف زادا) قبل أربعة وعشرين عامًا من أحداث ألعاب الجوع، بدءًا من صباح يوم جني ألعاب الجوع الخمسين، والمعروفة أيضًا باسم الربع الثاني.",
-      "genres_ar": [
-        "أكشن",
-        "مغامرات"
-      ],
-      "runtime_min": 158,
-      "trailer_youtube_id": "yVyiizh6uNY"
-    },
-    "abovethebelow": {
-      "title_en": "Above the Below",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Above-the-Below/HO00004601"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004601_580.jpg",
-      "title_ar": "أبوف ذا بيلو",
-      "synopsis_ar": "يعود ثلاثة رواد فضاء إلى الأرض فقط ليكتشفوا أن معركتهم من أجل البقاء قد بدأت للتو، بعد أن ألقيت مركبتهم الفضائية التالفة بعنف عبر الغلاف الجوي وتغرق في أعماق المحيط. مع نفاد الأكسجين بسرعة وتلاشى الأمل، يضطرون إلى اتخاذ خيار لا يمكن تصوره.",
-      "genres_ar": [
-        "أكشن",
-        "إثارة"
-      ],
-      "runtime_min": 86,
-      "trailer_youtube_id": "tGLRcV3PRDg"
-    },
-    "hexed": {
-      "title_en": "Hexed",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hexed/HO00004468"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004468_306.jpg",
-      "title_ar": "هكيسد",
-      "synopsis_ar": "تتعلم مراهقة محرجة وأمها من النوع أ أن خصوصياتها قد تكون قوى سحرية، مما يغير حياتهما ويكشف عن عالم سحري مخفي.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004602_534.jpg",
+      "title_ar": "ا ماوس هانت فور كريسماس",
+      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
       "genres_ar": [
         "رسوم متحركة",
-        "مغامرات"
-      ],
-      "runtime_min": 109,
-      "trailer_youtube_id": "UPG3R5778Gs"
-    },
-    "iplayrocky": {
-      "title_en": "I Play Rocky",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/I-Play-Rocky/HO00004527"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004527_629.jpg",
-      "title_ar": "اي بلاي روكي",
-      "synopsis_ar": "قصة حقيقية لممثل مجهول يعتقد أنه لم يكن من المفترض أن يكتب روكي فحسب، بل أن يلعب دور روكي بالبوا. في مواجهة الرفض المستمر، يخاطر سيلفستر ستالون بكل شيء، ويرفض التخلي عن الدور القيادي ضد الصعاب المستحيلة.",
-      "genres_ar": [
-        "سيرة ذاتية",
-        "دراما"
-      ],
-      "runtime_min": 124,
-      "trailer_youtube_id": "M2LcIlzL7DA"
-    },
-    "burythedevil": {
-      "title_en": "Bury the Devil",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Bury-the-Devil/HO00004508"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004508_645.jpg",
-      "title_ar": "باري ذا ديفل",
-      "synopsis_ar": "عندما تجد الممرضة جوليا نفسها محاصرة داخل منزل مريض بالمرض الخرف، تبدأ في الشك في أن الأمور ليست كما تبدو، شيء شيطاني يتسرب من خلال شقوق هذا المنزل القديم. محاصرة وبدون مكان تلجأ إليه، سرعان ما تجد جوليا نفسها في معركة لتخليص المنزل من هذا الشر.",
-      "genres_ar": [
-        "رعب",
-        "إثارة"
-      ],
-      "runtime_min": 85,
-      "trailer_youtube_id": "DWVBlgCJ1Ns"
-    },
-    "maatrubhumi": {
-      "title_en": "Maatrubhumi - Hindi",
-      "languages": [
-        "Hindi"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Maatrubhumi---Hindi/HO00004600"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004600_794.jpg",
-      "title_ar": "مااترومن",
-      "synopsis_ar": "تدور أحداث الفيلم أرض الأجداد استنادًا إلى وقائع حقيقية جرت في منطقة جالوان بتاريخ 15 يونيو 2020، حيث واجه 200 جندي هندي قوة مكوّنة من 1200 جندي من جيش التحرير الشعبي الصيني. وفي ظل ظروف قاسية، يخوض الجنود معركة بطولية للدفاع عن أراضيهم، مجسدين الشجاعة وا",
-      "genres_ar": [
         "أكشن",
-        "دراما",
-        "حربي"
+        "عائلي"
       ],
-      "runtime_min": 152,
-      "trailer_youtube_id": "zRA-whTcz-c"
+      "runtime_min": 79,
+      "trailer_youtube_id": "ahWIT-lcr_M"
     },
     "dada": {
       "title_en": "Dada - Telugu",
@@ -363,7 +232,7 @@
           "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_Lkk90v3k.jpg",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_b6wPYCqF.jpg",
       "title_ar": "دادا - تليغو",
       "synopsis_ar": "يغزو زعيم عالم الجريمة الأنيق وغير المتنازل عنه شوارع مومباي الخارجة عن القانون بقوة، ويستخدم عدالته الشديدة المميزة كسلاح لتفكيك عصابة إجرامية مؤسسية قاتلة بشكل منهجي.",
       "genres_ar": [
@@ -394,28 +263,6 @@
       ],
       "runtime_min": 177,
       "trailer_youtube_id": "HKE5ZoM2XU8"
-    },
-    "mayanchapter1": {
-      "title_en": "Mayan:Chapter 1 - Malayalam",
-      "languages": [
-        "Malayalam"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Mayan:Chapter-1---Malayalam/HO00004587"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004587_052.jpg",
-      "title_ar": "مايان : جابتر ١",
-      "synopsis_ar": "مسكون بفقدان ابنته، يحقق ضابط شرطة مخصص في أسرار تقشعر لها الأبدان في منظر ريفي مغطى بالضباب، ويكشف عن عالم يتصادم فيه الرعب الشعبي والعمل المتفجر في فيلم خارق للطبيعة.",
-      "genres_ar": [
-        "رعب",
-        "غموض",
-        "إثارة"
-      ],
-      "runtime_min": 137,
-      "trailer_youtube_id": "SBD13C1cU9g"
     }
   }
 }
