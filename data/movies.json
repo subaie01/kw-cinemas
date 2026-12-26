@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T11:21:52.954715+00:00",
+  "last_updated": "2026-12-26T10:50:51.285706+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -28,7 +28,9 @@
       "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004586_otSI4J92.jpg",
       "trailer_youtube_id": "HKE5ZoM2XU8",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Athimanoharam%20-%20Malayalam%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "6.6"
+      },
       "imdb_id": "tt37539458",
       "release_date": "2026-12-24",
       "matched": true,
@@ -91,7 +93,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20official%20trailer",
       "ratings": {
-        "imdb": "6.7"
+        "imdb": "6.6"
       },
       "imdb_id": "tt21357150",
       "release_date": "2026-12-14",
