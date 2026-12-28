@@ -1,9 +1,48 @@
 {
-  "scraped_at": "2026-12-27T10:58:46.890620+00:00",
+  "scraped_at": "2026-12-28T12:51:04.281102+00:00",
   "failures": [
     "vox"
   ],
   "movies": {
+    "nightdriver": {
+      "title_en": "The Night Driver",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/the-night-driver/9999001587/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001587.jpg"
+    },
+    "paradiselostkorean": {
+      "title_en": "Paradise Lost - Korean",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/paradise-lost-korean/9999001586/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001586.jpg"
+    },
+    "chickenhareandthesecretofthegroundhog": {
+      "title_en": "Chickenhare And The Secret Of The Groundhog",
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/chickenhare-and-the-secret-of-the-groundhog/9999001585/NowShowing"
+        }
+      ],
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001585.jpg"
+    },
     "jumanjiopenworld": {
       "title_en": "Jumanji: Open World",
       "languages": [

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:58:50.709491+00:00",
+  "last_updated": "2026-12-28T12:51:11.176551+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -57,7 +57,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%20official%20trailer",
       "ratings": {
-        "imdb": "5.6"
+        "imdb": "5.5"
       },
       "imdb_id": "tt32557122",
       "release_date": "2026-12-23",
@@ -172,6 +172,85 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q134710963",
+      "title_ar": "Chickenhare And The Secret Of The Groundhog",
+      "title_en": "Chickenhare And The Secret Of The Groundhog",
+      "synopsis_ar": "",
+      "genres_ar": [
+        "فلم مغامرة",
+        "فلم عائلي"
+      ],
+      "runtime_min": 88,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001585.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Chickenhare%20And%20The%20Secret%20Of%20The%20Groundhog%20official%20trailer",
+      "ratings": {
+        "imdb": "6.5"
+      },
+      "imdb_id": "tt31260224",
+      "release_date": "2025-06-12",
+      "matched": true,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/chickenhare-and-the-secret-of-the-groundhog/9999001585/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-nightdriver",
+      "title_ar": "The Night Driver",
+      "title_en": "The Night Driver",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001587.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Night%20Driver%20official%20trailer",
+      "ratings": {
+        "imdb": "5.1"
+      },
+      "imdb_id": "tt14538056",
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/the-night-driver/9999001587/NowShowing"
+        }
+      ]
+    },
+    {
+      "id": "local-paradiselostkorean",
+      "title_ar": "Paradise Lost - Korean",
+      "title_en": "Paradise Lost - Korean",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001586.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Paradise%20Lost%20-%20Korean%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "sky",
+          "booking_url": "https://www.skycinemaskw.com/movie-information/paradise-lost-korean/9999001586/NowShowing"
         }
       ]
     },
