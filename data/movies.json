@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T12:51:11.176551+00:00",
+  "last_updated": "2026-12-29T12:03:33.517637+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -264,7 +264,9 @@
       "poster": "https://www.skycinemaskw.com/images/movies/9999001584.jpg",
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%20official%20trailer",
-      "ratings": {},
+      "ratings": {
+        "imdb": "6.2"
+      },
       "imdb_id": "tt26735127",
       "release_date": null,
       "matched": false,
