@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T12:03:33.517637+00:00",
+  "last_updated": "2026-12-30T11:36:38.360039+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -126,7 +126,7 @@
       "trailer_youtube_id": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%3A%20Part%20Three%20official%20trailer",
       "ratings": {
-        "imdb": "7.8"
+        "imdb": "7.7"
       },
       "imdb_id": "tt31378509",
       "release_date": "2026-12-02",
@@ -142,36 +142,6 @@
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "wd-Q136563724",
-      "title_ar": "ا ماوس هانت فور كريسماس",
-      "title_en": "A Mouse Hunt for Christmas",
-      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
-      "genres_ar": [
-        "رسوم متحركة",
-        "أكشن",
-        "عائلي"
-      ],
-      "runtime_min": 80,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004602_534.jpg",
-      "trailer_youtube_id": "ahWIT-lcr_M",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=A%20Mouse%20Hunt%20for%20Christmas%20official%20trailer",
-      "ratings": {
-        "imdb": "6.0"
-      },
-      "imdb_id": "tt35727399",
-      "release_date": "2025-11-06",
-      "matched": true,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
         }
       ]
     },
@@ -199,6 +169,10 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Chickenhare-and-the-Secret-of-the-Groundhog/HO00004603"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/chickenhare-and-the-secret-of-the-groundhog/9999001585/NowShowing"
         }
@@ -225,6 +199,10 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Night-Driver/HO00004620"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/the-night-driver/9999001587/NowShowing"
         }
@@ -245,9 +223,14 @@
       "release_date": null,
       "matched": false,
       "languages": [
-        "English"
+        "English",
+        "Korean"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Paradise-Lost---Korean/HO00004623"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/paradise-lost-korean/9999001586/NowShowing"
@@ -347,6 +330,30 @@
       ]
     },
     {
+      "id": "local-asgoodasdead2",
+      "title_ar": "As Good As Dead 2",
+      "title_en": "As Good As Dead 2",
+      "synopsis_ar": "",
+      "genres_ar": [],
+      "runtime_min": null,
+      "poster": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
+      "trailer_youtube_id": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=As%20Good%20As%20Dead%202%20official%20trailer",
+      "ratings": {},
+      "imdb_id": null,
+      "release_date": null,
+      "matched": false,
+      "languages": [
+        "English"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
+        }
+      ]
+    },
+    {
       "id": "local-hadoota",
       "title_ar": "Hadoota",
       "title_en": "Hadoota",
@@ -369,30 +376,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
-        }
-      ]
-    },
-    {
-      "id": "local-asgoodasdead2",
-      "title_ar": "As Good As Dead 2",
-      "title_en": "As Good As Dead 2",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=As%20Good%20As%20Dead%202%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
         }
       ]
     },
@@ -424,6 +407,35 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
+        }
+      ]
+    },
+    {
+      "id": "wd-Q142842627",
+      "title_ar": "ارندو فانم - تاميل",
+      "title_en": "Irandu Vaanam - Tamil",
+      "synopsis_ar": "جيفا، باحثة طموحة عن عمل في الخارج تعمل لدى منظمة غير حكومية في كودايكانال، تتواصل مع كيال، مذيعة الراديو، من خلال هاتف راديو قديم لتكتشف أنه يعيش في عام 2017 بينما تعيش هي في عام 2022.",
+      "genres_ar": [
+        "رومانسي",
+        "دراما"
+      ],
+      "runtime_min": 159,
+      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004630_b8OyJfol.jpg",
+      "trailer_youtube_id": "MizbzoV8ooI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Irandu%20Vaanam%20-%20Tamil%20official%20trailer",
+      "ratings": {
+        "imdb": "9.3"
+      },
+      "imdb_id": "tt26439541",
+      "release_date": null,
+      "matched": true,
+      "languages": [
+        "Tamil"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Irandu-Vaanam---Tamil/HO00004630"
         }
       ]
     }

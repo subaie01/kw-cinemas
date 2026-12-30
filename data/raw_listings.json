@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T12:03:28.721443+00:00",
+  "scraped_at": "2026-12-30T11:36:32.811821+00:00",
   "failures": [
     "vox"
   ],
@@ -11,24 +11,48 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/The-Night-Driver/HO00004620"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/the-night-driver/9999001587/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001587.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001587.jpg",
+      "title_ar": "ذا نايت درايفر",
+      "synopsis_ar": "يشعر هوردس ماثيسون، وهو مندوب مبيعات أدوية متجول، باليأس للعودة إلى المنزل إلى زوجته شيريل وعائلته بعد نجاته من مواجهة مع قاتل مختل عقليًا، فقط ليطارده بلا هوادة عبر البلاد.",
+      "genres_ar": [
+        "إثارة"
+      ],
+      "runtime_min": 85,
+      "trailer_youtube_id": "Yz21QSVUODo"
     },
     "paradiselostkorean": {
       "title_en": "Paradise Lost - Korean",
       "languages": [
-        "English"
+        "English",
+        "Korean"
       ],
       "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Paradise-Lost---Korean/HO00004623"
+        },
         {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/paradise-lost-korean/9999001586/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001586.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001586.jpg",
+      "title_ar": "براديس لوست - كوريا",
+      "synopsis_ar": "قصة إثارة نفسية تتكشف عندما يعود Ryu Sun-woo، الابن الذي يُفترض أنه مات في اختفاء حافلة تخييم مدرسية قبل تسع سنوات، بأعجوبة حيًا إلى والدته الحزينة، Ryu So-young.",
+      "genres_ar": [
+        "دراما",
+        "غموض"
+      ],
+      "runtime_min": 100,
+      "trailer_youtube_id": "LrKVpCkKOaU"
     },
     "chickenhareandthesecretofthegroundhog": {
       "title_en": "Chickenhare And The Secret Of The Groundhog",
@@ -37,11 +61,23 @@
       ],
       "cinemas": [
         {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Chickenhare-and-the-Secret-of-the-Groundhog/HO00004603"
+        },
+        {
           "id": "sky",
           "booking_url": "https://www.skycinemaskw.com/movie-information/chickenhare-and-the-secret-of-the-groundhog/9999001585/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001585.jpg"
+      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001585.jpg",
+      "title_ar": "تشكنهري اند ذا سيكرت اوف ذا قراوندهوق",
+      "synopsis_ar": "ينطلق تشيكنهار في مهمة ملحمية، وهو حيوان مرموط غامض يتمتع بالقدرة على عكس الزمن وإنقاذ جنسه. تأخذ مغامرته منعطفًا خطيرًا عندما تكتشف مجموعته أنهم ليسوا الوحيدين الذين يبحثون عن هذه القوة القديمة.",
+      "genres_ar": [
+        "رسوم متحركة",
+        "مغامرات"
+      ],
+      "runtime_min": 89,
+      "trailer_youtube_id": "bZIhrYYPdLE"
     },
     "jumanjiopenworld": {
       "title_en": "Jumanji: Open World",
@@ -196,27 +232,6 @@
       "runtime_min": 87,
       "trailer_youtube_id": "1AW1t15lWjk"
     },
-    "hadoota": {
-      "title_en": "Hadoota (Egyptian) - Arabic",
-      "languages": [
-        "Arabic"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004569_851.jpg",
-      "title_ar": "حدوتة",
-      "synopsis_ar": "يدور الفيلم حول \"حدوتة\" (أحمد حلمي)، بلطجي في الأربعينيات من عمره، يجد نفسه في ورطة حقيقية عندما يكتشف أنه نسي المكان الذي خَبّأ فيه شاهداً مهماً كان قد خطفه. وللخروج من هذا المأزق، يلجأ إلى أخصائية علاج بالتنويم المغناطيسي (أمينة خليل) لتساعده على استرجا",
-      "genres_ar": [
-        "دراما",
-        "كوميدي"
-      ],
-      "runtime_min": 118,
-      "trailer_youtube_id": "3N6psMiU-DI"
-    },
     "asgoodasdead2": {
       "title_en": "As Good As Dead 2",
       "languages": [
@@ -238,27 +253,26 @@
       "runtime_min": 101,
       "trailer_youtube_id": "FgiEjB5c6u8"
     },
-    "amousehuntforchristmas": {
-      "title_en": "A Mouse Hunt for Christmas",
+    "hadoota": {
+      "title_en": "Hadoota (Egyptian) - Arabic",
       "languages": [
-        "English"
+        "Arabic"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/A-Mouse-Hunt-for-Christmas/HO00004602"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Hadoota-(Egyptian)---Arabic/HO00004569"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004602_534.jpg",
-      "title_ar": "ا ماوس هانت فور كريسماس",
-      "synopsis_ar": "تتوقف استعدادات عطلة الفئران المبهجة فجأة عندما تعلن عائلة بشرية من المدينة عن وصولها. في صراع ملحمي على السلطة بين الفأر والإنسان: من هو الآفة؟",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004569_851.jpg",
+      "title_ar": "حدوتة",
+      "synopsis_ar": "يدور الفيلم حول \"حدوتة\" (أحمد حلمي)، بلطجي في الأربعينيات من عمره، يجد نفسه في ورطة حقيقية عندما يكتشف أنه نسي المكان الذي خَبّأ فيه شاهداً مهماً كان قد خطفه. وللخروج من هذا المأزق، يلجأ إلى أخصائية علاج بالتنويم المغناطيسي (أمينة خليل) لتساعده على استرجا",
       "genres_ar": [
-        "رسوم متحركة",
-        "أكشن",
-        "عائلي"
+        "دراما",
+        "كوميدي"
       ],
-      "runtime_min": 79,
-      "trailer_youtube_id": "ahWIT-lcr_M"
+      "runtime_min": 118,
+      "trailer_youtube_id": "3N6psMiU-DI"
     },
     "dada": {
       "title_en": "Dada - Telugu",
@@ -302,6 +316,27 @@
       ],
       "runtime_min": 177,
       "trailer_youtube_id": "HKE5ZoM2XU8"
+    },
+    "iranduvaanam": {
+      "title_en": "Irandu Vaanam - Tamil",
+      "languages": [
+        "Tamil"
+      ],
+      "cinemas": [
+        {
+          "id": "cinescape",
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Irandu-Vaanam---Tamil/HO00004630"
+        }
+      ],
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004630_b8OyJfol.jpg",
+      "title_ar": "ارندو فانم - تاميل",
+      "synopsis_ar": "جيفا، باحثة طموحة عن عمل في الخارج تعمل لدى منظمة غير حكومية في كودايكانال، تتواصل مع كيال، مذيعة الراديو، من خلال هاتف راديو قديم لتكتشف أنه يعيش في عام 2017 بينما تعيش هي في عام 2022.",
+      "genres_ar": [
+        "رومانسي",
+        "دراما"
+      ],
+      "runtime_min": 159,
+      "trailer_youtube_id": "MizbzoV8ooI"
     }
   }
 }
