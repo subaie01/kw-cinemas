@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T11:36:32.811821+00:00",
+  "scraped_at": "2026-12-31T11:58:18.225369+00:00",
   "failures": [
     "vox"
   ],
@@ -181,32 +181,6 @@
       "runtime_min": 151,
       "trailer_youtube_id": "9XTuc1aZPT0"
     },
-    "dunepart3": {
-      "title_en": "Dune: Part Three",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Three/HO00004327"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
-        }
-      ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001579.jpg",
-      "title_ar": "دون : بارت ثري",
-      "synopsis_ar": "كإمبراطور، يتصارع بول أتريديس مع عواقب صعوده إلى السلطة حيث تهدد المؤامرات السياسية والحرب المقدسة التي تمتد عبر المجرة المستقبل الذي يمكن أن يتنبأ به وحده.",
-      "genres_ar": [
-        "أكشن",
-        "خيال علمي",
-        "مغامرات"
-      ],
-      "runtime_min": 150,
-      "trailer_youtube_id": "6cZ8gvXjdgk"
-    },
     "aloyoonalsaherasaudi": {
       "title_en": "Al Oyoon Al Sahera (Saudi) - Arabic",
       "languages": [
@@ -216,13 +190,9 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Al-Oyoon-Al-Sahera-(Saudi)---Arabic/HO00004617"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/al-oyoon-al-sahera-(saudi)-arabic/9999001577/NowShowing"
         }
       ],
-      "poster_src": "https://www.skycinemaskw.com/images/movies/9999001577.jpg",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004617_wfvNZlWN.jpg",
       "title_ar": "العيون الساهرة",
       "synopsis_ar": "تختفي طفلة في الخامسة من عمرها من أحد المراكز التجارية بالرياض، فيقود محقق لا يزال يعاني من فقدان ابنه رحلة البحث عنها، لتكشف القضية شبكة مخدرات وسرًا عائليًا خطيرًا.",
       "genres_ar": [
@@ -231,27 +201,6 @@
       ],
       "runtime_min": 87,
       "trailer_youtube_id": "1AW1t15lWjk"
-    },
-    "asgoodasdead2": {
-      "title_en": "As Good As Dead 2",
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
-        }
-      ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004588_659.jpg",
-      "title_ar": "إز غود از ديد ٢",
-      "synopsis_ar": "بعد أحداث الفيلم الأول، يتعامل عميل إدارة المخدرات السابق براين مع آثار هزيمة القتلة الذين أرسلهم كابتن شرطة لوس أنجلوس سوني كيلبان لقتله.",
-      "genres_ar": [
-        "أكشن",
-        "إثارة"
-      ],
-      "runtime_min": 101,
-      "trailer_youtube_id": "FgiEjB5c6u8"
     },
     "hadoota": {
       "title_en": "Hadoota (Egyptian) - Arabic",
@@ -274,27 +223,27 @@
       "runtime_min": 118,
       "trailer_youtube_id": "3N6psMiU-DI"
     },
-    "dada": {
-      "title_en": "Dada - Telugu",
+    "dunepart3": {
+      "title_en": "Dune: Part Three",
       "languages": [
-        "Telugu"
+        "English"
       ],
       "cinemas": [
         {
           "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
+          "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Three/HO00004327"
         }
       ],
-      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_b6wPYCqF.jpg",
-      "title_ar": "دادا - تليغو",
-      "synopsis_ar": "يغزو زعيم عالم الجريمة الأنيق وغير المتنازل عنه شوارع مومباي الخارجة عن القانون بقوة، ويستخدم عدالته الشديدة المميزة كسلاح لتفكيك عصابة إجرامية مؤسسية قاتلة بشكل منهجي.",
+      "poster_src": "https://cdn.cinescape.com.kw/movies/web_small/HO00004327_463.jpg",
+      "title_ar": "دون : بارت ثري",
+      "synopsis_ar": "كإمبراطور، يتصارع بول أتريديس مع عواقب صعوده إلى السلطة حيث تهدد المؤامرات السياسية والحرب المقدسة التي تمتد عبر المجرة المستقبل الذي يمكن أن يتنبأ به وحده.",
       "genres_ar": [
         "أكشن",
-        "جريمة",
-        "دراما"
+        "خيال علمي",
+        "مغامرات"
       ],
-      "runtime_min": 154,
-      "trailer_youtube_id": "xN5mZGJVUrE"
+      "runtime_min": 150,
+      "trailer_youtube_id": "6cZ8gvXjdgk"
     },
     "athimanoharam": {
       "title_en": "Athimanoharam - Malayalam",

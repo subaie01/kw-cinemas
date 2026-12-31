@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:36:38.360039+00:00",
+  "last_updated": "2026-12-31T11:58:22.529405+00:00",
   "cinemas": {
     "cinescape": {
       "name_ar": "سينسكيب"
@@ -138,10 +138,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Dune:-Part-Three/HO00004327"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579/NowShowing"
         }
       ]
     },
@@ -322,34 +318,6 @@
         {
           "id": "cinescape",
           "booking_url": "https://www.cinescape.com.kw/movie-details/Al-Oyoon-Al-Sahera-(Saudi)---Arabic/HO00004617"
-        },
-        {
-          "id": "sky",
-          "booking_url": "https://www.skycinemaskw.com/movie-information/al-oyoon-al-sahera-(saudi)-arabic/9999001577/NowShowing"
-        }
-      ]
-    },
-    {
-      "id": "local-asgoodasdead2",
-      "title_ar": "As Good As Dead 2",
-      "title_en": "As Good As Dead 2",
-      "synopsis_ar": "",
-      "genres_ar": [],
-      "runtime_min": null,
-      "poster": "https://www.skycinemaskw.com/images/movies/9999001576.jpg",
-      "trailer_youtube_id": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=As%20Good%20As%20Dead%202%20official%20trailer",
-      "ratings": {},
-      "imdb_id": null,
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "English"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/As-Good-As-Dead-2/HO00004588"
         }
       ]
     },
@@ -380,37 +348,6 @@
       ]
     },
     {
-      "id": "local-dada",
-      "title_ar": "دادا - تليغو",
-      "title_en": "Dada - Telugu",
-      "synopsis_ar": "يغزو زعيم عالم الجريمة الأنيق وغير المتنازل عنه شوارع مومباي الخارجة عن القانون بقوة، ويستخدم عدالته الشديدة المميزة كسلاح لتفكيك عصابة إجرامية مؤسسية قاتلة بشكل منهجي.",
-      "genres_ar": [
-        "أكشن",
-        "جريمة",
-        "دراما"
-      ],
-      "runtime_min": 154,
-      "poster": "https://cdn.cinescape.com.kw/movies/web_small/HO00004619_Lkk90v3k.jpg",
-      "trailer_youtube_id": "xN5mZGJVUrE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dada%20-%20Telugu%20official%20trailer",
-      "ratings": {
-        "imdb": "8.1",
-        "rotten_tomatoes": "80%"
-      },
-      "imdb_id": "tt25405130",
-      "release_date": null,
-      "matched": false,
-      "languages": [
-        "Telugu"
-      ],
-      "cinemas": [
-        {
-          "id": "cinescape",
-          "booking_url": "https://www.cinescape.com.kw/movie-details/Dada---Telugu/HO00004619"
-        }
-      ]
-    },
-    {
       "id": "wd-Q142842627",
       "title_ar": "ارندو فانم - تاميل",
       "title_en": "Irandu Vaanam - Tamil",
@@ -424,7 +361,7 @@
       "trailer_youtube_id": "MizbzoV8ooI",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Irandu%20Vaanam%20-%20Tamil%20official%20trailer",
       "ratings": {
-        "imdb": "9.3"
+        "imdb": "9.2"
       },
       "imdb_id": "tt26439541",
       "release_date": null,
